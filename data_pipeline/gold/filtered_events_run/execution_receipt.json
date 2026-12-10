@@ -1,0 +1,52 @@
+{
+  "status": "verified",
+  "source": "customer_behavior_data.silver.events_dedup",
+  "source_version": 0,
+  "source_rows": 403862202,
+  "removed_rows": 12630975,
+  "excluded_utc_dates": [
+    "2019-11-15",
+    "2020-01-02",
+    "2020-04-20",
+    "2020-04-21"
+  ],
+  "target": "customer_behavior_data.gold.events_filtered",
+  "workspace_notebook": "/Users/<your-user>/customer_behavior_gold/filter_events",
+  "idempotency_token": "96d4af1a-4ecf-4efe-9495-d4a572c3a8c4",
+  "run_id": 274021404222530,
+  "expected_retained_rows": 391231227,
+  "notebook_sha256": "3fa1bb7588a180d4704046440d86cdbd4ff403c5410f66708e692b481f23c982",
+  "run_page_url": "https://<workspace-host>/?o=<workspace-id>#job/831480957459133/run/274021404222530",
+  "job_result": {
+    "life_cycle_state": "TERMINATED",
+    "result_state": "SUCCESS",
+    "state_message": "",
+    "user_cancelled_or_timedout": false
+  },
+  "verified_target_version": 0,
+  "retained_rows": 391231227,
+  "removed_by_utc_day": {
+    "2019-11-15": 6145853,
+    "2020-01-02": 1735111,
+    "2020-04-20": 2360249,
+    "2020-04-21": 2389762
+  },
+  "verification": {
+    "delta_schema_match": true,
+    "zero_excluded_events": true,
+    "month_event_type_groups_match": 21,
+    "row_conservation": true,
+    "source_latest_version_unchanged": 3,
+    "protected_tables_unchanged": 19,
+    "timestamps_types_preserved_by_unmodified_projection": true
+  },
+  "sql_statements": {
+    "removed_by_day_type": "01f1eba9-e6dc-179d-a5f2-f2492eba628d",
+    "source_counts": "01f1eba9-e4a2-1770-8cac-d6bd56d6d1c2",
+    "source_history_after": "01f1ebaa-41fb-1cfd-a836-b6654b5a0b4a",
+    "source_history_before": "01f1eba9-e30a-15d7-896d-945ce0d483d7",
+    "source_history_full_before": "01f1eba9-e3c8-1243-acb0-80490e43c8ae",
+    "target_counts": "01f1ebaa-3e46-142d-91ef-e2874fba2926",
+    "target_history": "01f1ebaa-3d37-13e9-9dc8-ff9aa6ca65f1"
+  }
+}

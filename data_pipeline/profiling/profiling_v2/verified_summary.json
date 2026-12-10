@@ -1,0 +1,277 @@
+{
+  "status": "VERIFIED",
+  "run_id": 953332500112015,
+  "report_path": "/Volumes/customer_behavior_data/default/customer_behavior_data/profiling_v2/20261128T045735760315Z_da21d5e1a985",
+  "total_rows": 411709736,
+  "months": [
+    {
+      "month": "2019_oct",
+      "rows": 42448764,
+      "duplicate_groups": 18099,
+      "duplicate_involved_rows": 48319,
+      "duplicate_surplus": 30220,
+      "surplus_rate_pct": 0.07119170772557712,
+      "zero_prices": 68673,
+      "negative_prices": 0,
+      "nonfinite_prices": 0,
+      "invalid_prices": 0,
+      "invalid_timestamps": 0,
+      "noncanonical_timestamps": 0,
+      "out_of_month_timestamps": 0,
+      "relationship_conflicting_keys": {
+        "product_id__brand": 137,
+        "product_id__category_id": 0,
+        "product_id__category_code": 0,
+        "user_session__user_id": 348
+      }
+    },
+    {
+      "month": "2019_nov",
+      "rows": 67501979,
+      "duplicate_groups": 57553,
+      "duplicate_involved_rows": 158072,
+      "duplicate_surplus": 100519,
+      "surplus_rate_pct": 0.14891267113813064,
+      "zero_prices": 188088,
+      "negative_prices": 0,
+      "nonfinite_prices": 0,
+      "invalid_prices": 0,
+      "invalid_timestamps": 0,
+      "noncanonical_timestamps": 0,
+      "out_of_month_timestamps": 0,
+      "relationship_conflicting_keys": {
+        "product_id__brand": 136,
+        "product_id__category_id": 0,
+        "product_id__category_code": 0,
+        "user_session__user_id": 591
+      }
+    },
+    {
+      "month": "2019_dec",
+      "rows": 67542878,
+      "duplicate_groups": 62984,
+      "duplicate_involved_rows": 175103,
+      "duplicate_surplus": 112119,
+      "surplus_rate_pct": 0.16599677615158773,
+      "zero_prices": 63087,
+      "negative_prices": 0,
+      "nonfinite_prices": 0,
+      "invalid_prices": 0,
+      "invalid_timestamps": 0,
+      "noncanonical_timestamps": 0,
+      "out_of_month_timestamps": 0,
+      "relationship_conflicting_keys": {
+        "product_id__brand": 629,
+        "product_id__category_id": 0,
+        "product_id__category_code": 0,
+        "user_session__user_id": 1472
+      }
+    },
+    {
+      "month": "2020_jan",
+      "rows": 55967041,
+      "duplicate_groups": 80254,
+      "duplicate_involved_rows": 217850,
+      "duplicate_surplus": 137596,
+      "surplus_rate_pct": 0.24585183983552034,
+      "zero_prices": 176109,
+      "negative_prices": 0,
+      "nonfinite_prices": 0,
+      "invalid_prices": 0,
+      "invalid_timestamps": 0,
+      "noncanonical_timestamps": 0,
+      "out_of_month_timestamps": 0,
+      "relationship_conflicting_keys": {
+        "product_id__brand": 990,
+        "product_id__category_id": 0,
+        "product_id__category_code": 0,
+        "user_session__user_id": 1230
+      }
+    },
+    {
+      "month": "2020_feb",
+      "rows": 55318565,
+      "duplicate_groups": 599054,
+      "duplicate_involved_rows": 1302970,
+      "duplicate_surplus": 703916,
+      "surplus_rate_pct": 1.2724769704347898,
+      "zero_prices": 87509,
+      "negative_prices": 0,
+      "nonfinite_prices": 0,
+      "invalid_prices": 0,
+      "invalid_timestamps": 0,
+      "noncanonical_timestamps": 0,
+      "out_of_month_timestamps": 0,
+      "relationship_conflicting_keys": {
+        "product_id__brand": 189,
+        "product_id__category_id": 0,
+        "product_id__category_code": 0,
+        "user_session__user_id": 956
+      }
+    },
+    {
+      "month": "2020_mar",
+      "rows": 56341241,
+      "duplicate_groups": 100020,
+      "duplicate_involved_rows": 265932,
+      "duplicate_surplus": 165912,
+      "surplus_rate_pct": 0.29447700663888465,
+      "zero_prices": 66908,
+      "negative_prices": 0,
+      "nonfinite_prices": 0,
+      "invalid_prices": 0,
+      "invalid_timestamps": 0,
+      "noncanonical_timestamps": 0,
+      "out_of_month_timestamps": 0,
+      "relationship_conflicting_keys": {
+        "product_id__brand": 239,
+        "product_id__category_id": 0,
+        "product_id__category_code": 0,
+        "user_session__user_id": 719
+      }
+    },
+    {
+      "month": "2020_apr",
+      "rows": 66589268,
+      "duplicate_groups": 83652,
+      "duplicate_involved_rows": 217792,
+      "duplicate_surplus": 134140,
+      "surplus_rate_pct": 0.20144387230687083,
+      "zero_prices": 64091,
+      "negative_prices": 0,
+      "nonfinite_prices": 0,
+      "invalid_prices": 0,
+      "invalid_timestamps": 0,
+      "noncanonical_timestamps": 0,
+      "out_of_month_timestamps": 0,
+      "relationship_conflicting_keys": {
+        "product_id__brand": 410,
+        "product_id__category_id": 0,
+        "product_id__category_code": 0,
+        "user_session__user_id": 1619
+      }
+    }
+  ],
+  "global_duplicates": {
+    "method": "disjoint_timestamp_partition_proof",
+    "cross_month_duplicate_groups": 0,
+    "rows_in_cross_month_groups": 0,
+    "additional_cross_month_surplus": 0,
+    "proof": "Every row parses deterministically in UTC and lies within its own [start,end) month. These seven intervals are disjoint. Equal complete raw rows imply equal raw event_time and equal parsed timestamp, so cannot occur in different months.",
+    "evidence": [
+      {
+        "month": "2019_oct",
+        "rows": 42448764,
+        "parsed_rows": 42448764,
+        "missing_time": 0,
+        "invalid_nonmissing_time": 0,
+        "outside_own_month": 0,
+        "start_inclusive": "2019-10-01",
+        "end_exclusive": "2019-11-01"
+      },
+      {
+        "month": "2019_nov",
+        "rows": 67501979,
+        "parsed_rows": 67501979,
+        "missing_time": 0,
+        "invalid_nonmissing_time": 0,
+        "outside_own_month": 0,
+        "start_inclusive": "2019-11-01",
+        "end_exclusive": "2019-12-01"
+      },
+      {
+        "month": "2019_dec",
+        "rows": 67542878,
+        "parsed_rows": 67542878,
+        "missing_time": 0,
+        "invalid_nonmissing_time": 0,
+        "outside_own_month": 0,
+        "start_inclusive": "2019-12-01",
+        "end_exclusive": "2020-01-01"
+      },
+      {
+        "month": "2020_jan",
+        "rows": 55967041,
+        "parsed_rows": 55967041,
+        "missing_time": 0,
+        "invalid_nonmissing_time": 0,
+        "outside_own_month": 0,
+        "start_inclusive": "2020-01-01",
+        "end_exclusive": "2020-02-01"
+      },
+      {
+        "month": "2020_feb",
+        "rows": 55318565,
+        "parsed_rows": 55318565,
+        "missing_time": 0,
+        "invalid_nonmissing_time": 0,
+        "outside_own_month": 0,
+        "start_inclusive": "2020-02-01",
+        "end_exclusive": "2020-03-01"
+      },
+      {
+        "month": "2020_mar",
+        "rows": 56341241,
+        "parsed_rows": 56341241,
+        "missing_time": 0,
+        "invalid_nonmissing_time": 0,
+        "outside_own_month": 0,
+        "start_inclusive": "2020-03-01",
+        "end_exclusive": "2020-04-01"
+      },
+      {
+        "month": "2020_apr",
+        "rows": 66589268,
+        "parsed_rows": 66589268,
+        "missing_time": 0,
+        "invalid_nonmissing_time": 0,
+        "outside_own_month": 0,
+        "start_inclusive": "2020-04-01",
+        "end_exclusive": "2020-05-01"
+      }
+    ],
+    "within_month_surplus_sum": 1384422,
+    "global_metrics": {
+      "row_count": 411709736,
+      "duplicate_groups": 1001616,
+      "rows_in_repeated_groups": 2386038,
+      "surplus_copies": 1384422,
+      "distinct_rows": 410325314,
+      "rows_in_repeated_groups_rate_pct": 0.5795437395242944,
+      "surplus_rate_pct": 0.33626166178397104,
+      "duplicate_group_rate_pct_of_distinct": 0.24410290221577702
+    },
+    "global_duplicate_groups": 1001616,
+    "global_rows_in_repeated_groups": 2386038,
+    "global_surplus_copies": 1384422,
+    "global_distinct_rows": 410325314,
+    "global_surplus_rate_pct": 0.33626166178397104
+  },
+  "global_relationships": {
+    "product_id__brand": {
+      "conflicting_keys": 3359,
+      "affected_event_rows": 6940163,
+      "known_target_event_rows": 6876876,
+      "missing_to_known_keys": 84049
+    },
+    "product_id__category_id": {
+      "conflicting_keys": 147209,
+      "affected_event_rows": 343129503,
+      "known_target_event_rows": 343129503,
+      "missing_to_known_keys": 0
+    },
+    "product_id__category_code": {
+      "conflicting_keys": 44715,
+      "affected_event_rows": 185906500,
+      "known_target_event_rows": 185255295,
+      "missing_to_known_keys": 76920
+    },
+    "user_session__user_id": {
+      "conflicting_keys": 7037,
+      "affected_event_rows": 26775,
+      "known_target_event_rows": 26775,
+      "missing_to_known_keys": 0
+    }
+  },
+  "schema_passed": true
+}

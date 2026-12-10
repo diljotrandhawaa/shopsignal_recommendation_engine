@@ -1,0 +1,210 @@
+{
+  "silver_table": "customer_behavior_data.silver.events",
+  "report_path": "/Volumes/customer_behavior_data/default/customer_behavior_data/silver_load/20261128T224524Z",
+  "bronze": [
+    {
+      "table": "customer_behavior_data.bronze.events_2019_oct",
+      "delta_version": 1,
+      "rows": 42448764,
+      "expected_from_load_receipt": 42448764,
+      "matches": true
+    },
+    {
+      "table": "customer_behavior_data.bronze.events_2019_nov",
+      "delta_version": 1,
+      "rows": 67501979,
+      "expected_from_load_receipt": 67501979,
+      "matches": true
+    },
+    {
+      "table": "customer_behavior_data.bronze.events_2019_dec",
+      "delta_version": 1,
+      "rows": 67542878,
+      "expected_from_load_receipt": 67542878,
+      "matches": true
+    },
+    {
+      "table": "customer_behavior_data.bronze.events_2020_jan",
+      "delta_version": 1,
+      "rows": 55967041,
+      "expected_from_load_receipt": 55967041,
+      "matches": true
+    },
+    {
+      "table": "customer_behavior_data.bronze.events_2020_feb",
+      "delta_version": 1,
+      "rows": 55318565,
+      "expected_from_load_receipt": 55318565,
+      "matches": true
+    },
+    {
+      "table": "customer_behavior_data.bronze.events_2020_mar",
+      "delta_version": 1,
+      "rows": 56341241,
+      "expected_from_load_receipt": 56341241,
+      "matches": true
+    },
+    {
+      "table": "customer_behavior_data.bronze.events_2020_apr",
+      "delta_version": 1,
+      "rows": 66589268,
+      "expected_from_load_receipt": 66589268,
+      "matches": true
+    }
+  ],
+  "bronze_total": 411709736,
+  "silver_rows": 411709736,
+  "rejected_rows": 0,
+  "rejects_by_reason": {},
+  "reject_table": null,
+  "schema": [
+    {
+      "name": "user_id",
+      "type": "bigint",
+      "nullable": true
+    },
+    {
+      "name": "product_id",
+      "type": "bigint",
+      "nullable": true
+    },
+    {
+      "name": "event_type",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "event_time",
+      "type": "timestamp",
+      "nullable": true
+    }
+  ],
+  "verification": {
+    "rows": 411709736,
+    "user_id_nulls": 0,
+    "product_id_nulls": 0,
+    "event_type_nulls": 0,
+    "event_time_nulls": 0,
+    "user_id_nonpositive": 0,
+    "product_id_nonpositive": 0,
+    "user_id_min": 10300217,
+    "user_id_max": 649775983,
+    "product_id_min": 1000365,
+    "product_id_max": 100234250,
+    "event_time_min": "2019-10-01 00:00:00",
+    "event_time_max": "2020-04-30 23:59:59",
+    "event_time_outside_oct2019_apr2020": 0,
+    "unexpected_event_types": 0
+  },
+  "event_type_counts": {
+    "purchase": 6848824,
+    "cart": 19114063,
+    "view": 385746849
+  },
+  "duplicates_4_columns": {
+    "duplicate_groups": 1155513,
+    "rows_in_duplicate_groups": 2760293,
+    "surplus_copies": 1604780,
+    "max_copies": 257,
+    "groups_artifact": "/Volumes/customer_behavior_data/default/customer_behavior_data/silver_load/20261128T224524Z/duplicate_groups_4col",
+    "examples": [
+      {
+        "user_id": 536911254,
+        "product_id": 4804718,
+        "event_type": "cart",
+        "event_time": "2020-02-24 17:23:42",
+        "copies": 257
+      },
+      {
+        "user_id": 515032042,
+        "product_id": 1004873,
+        "event_type": "cart",
+        "event_time": "2020-02-10 00:29:33",
+        "copies": 201
+      },
+      {
+        "user_id": 515032042,
+        "product_id": 1004873,
+        "event_type": "cart",
+        "event_time": "2020-02-10 00:29:34",
+        "copies": 138
+      },
+      {
+        "user_id": 536911254,
+        "product_id": 4804718,
+        "event_type": "cart",
+        "event_time": "2020-02-24 17:23:43",
+        "copies": 136
+      },
+      {
+        "user_id": 518906254,
+        "product_id": 8700090,
+        "event_type": "cart",
+        "event_time": "2020-02-15 09:52:35",
+        "copies": 132
+      },
+      {
+        "user_id": 624605470,
+        "product_id": 1004750,
+        "event_type": "cart",
+        "event_time": "2020-03-06 07:47:18",
+        "copies": 132
+      },
+      {
+        "user_id": 549621004,
+        "product_id": 28500010,
+        "event_type": "cart",
+        "event_time": "2020-01-23 15:45:50",
+        "copies": 131
+      },
+      {
+        "user_id": 553431815,
+        "product_id": 1005107,
+        "event_type": "cart",
+        "event_time": "2020-01-30 18:39:36",
+        "copies": 127
+      },
+      {
+        "user_id": 576154686,
+        "product_id": 4804718,
+        "event_type": "cart",
+        "event_time": "2020-02-15 12:27:11",
+        "copies": 127
+      },
+      {
+        "user_id": 640826351,
+        "product_id": 12707969,
+        "event_type": "cart",
+        "event_time": "2020-04-13 12:56:57",
+        "copies": 123
+      }
+    ],
+    "by_event_type": {
+      "cart": {
+        "rows_in_duplicate_groups": 1455634,
+        "surplus": 941241
+      },
+      "view": {
+        "rows_in_duplicate_groups": 1001862,
+        "surplus": 512125
+      },
+      "purchase": {
+        "rows_in_duplicate_groups": 302797,
+        "surplus": 151414
+      }
+    },
+    "definition": "Rows identical in all four Silver columns (same user, product, event type and second). Not removed."
+  },
+  "checks": {
+    "silver_rows_equal_bronze_minus_rejects": true,
+    "columns_exact": true,
+    "types_correct": true,
+    "no_nulls_introduced": true,
+    "no_nonpositive_ids": true,
+    "timestamps_in_range": true,
+    "only_expected_event_types": true
+  },
+  "passed": true,
+  "started_utc": "2026-11-28T22:45:24.322221+00:00",
+  "completed_utc": "2026-11-28T22:49:25.152337+00:00"
+}

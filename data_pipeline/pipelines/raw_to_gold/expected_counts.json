@@ -1,0 +1,134 @@
+{
+  "_about": "Checkpoint counts recorded by the ORIGINAL runs in our workspace (customer_behavior_data). Notebooks compare against these; a mismatch fails only where the original notebook failed AND all parameters equal our defaults, otherwise it is printed as a warning.",
+  "_sources": {
+    "bronze": "bronze/bronze_load_receipt.json (run 496081860744257)",
+    "silver": "silver/silver_report.json (run 658348738251729)",
+    "dedup": "IGRIS_CHANGELOG.md entry 'Silver dedup table load started' (run 997976648499546)",
+    "filtered": "gold/filtered_events_run/execution_receipt.json + target_counts.json + removed_by_day_type.json (run 274021404222530)",
+    "cohort": "gold/recurring_buyers_jan_mar_run/execution_receipt.json (run 937833205197786); products/pairs from analysis/chronological_80_20_jan_mar/source_checks.rows.json (read VERSION AS OF 1)"
+  },
+  "bronze": {
+    "months": {
+      "2019-Oct": {
+        "table_suffix": "2019_oct",
+        "rows": 42448764,
+        "source_bytes_csv_gz": 1741928540
+      },
+      "2019-Nov": {
+        "table_suffix": "2019_nov",
+        "rows": 67501979,
+        "source_bytes_csv_gz": 2890421023
+      },
+      "2019-Dec": {
+        "table_suffix": "2019_dec",
+        "rows": 67542878,
+        "source_bytes_csv_gz": 2951549375
+      },
+      "2020-Jan": {
+        "table_suffix": "2020_jan",
+        "rows": 55967041,
+        "source_bytes_csv_gz": 2390063923
+      },
+      "2020-Feb": {
+        "table_suffix": "2020_feb",
+        "rows": 55318565,
+        "source_bytes_csv_gz": 2347087112
+      },
+      "2020-Mar": {
+        "table_suffix": "2020_mar",
+        "rows": 56341241,
+        "source_bytes_csv_gz": 2417362205
+      },
+      "2020-Apr": {
+        "table_suffix": "2020_apr",
+        "rows": 66589268,
+        "source_bytes_csv_gz": 2929933389
+      }
+    },
+    "total_rows": 411709736
+  },
+  "silver": {
+    "rows": 411709736,
+    "rejected_rows": 0,
+    "event_type_counts": {
+      "purchase": 6848824,
+      "cart": 19114063,
+      "view": 385746849
+    }
+  },
+  "dedup": {
+    "rows": 403862202,
+    "event_type_counts": {
+      "view": 380726652,
+      "cart": 16580811,
+      "purchase": 6554739
+    },
+    "removed_rows": 7847534
+  },
+  "filtered": {
+    "source_rows": 403862202,
+    "rows": 391231227,
+    "removed_rows": 12630975,
+    "removed_by_utc_day": {
+      "2019-11-15": 6145853,
+      "2020-01-02": 1735111,
+      "2020-04-20": 2360249,
+      "2020-04-21": 2389762
+    },
+    "removed_by_utc_day_and_type": {
+      "2019-11-15|cart": 434345,
+      "2019-11-15|view": 5711508,
+      "2020-01-02|cart": 62210,
+      "2020-01-02|view": 1672901,
+      "2020-04-20|cart": 109293,
+      "2020-04-20|purchase": 22,
+      "2020-04-20|view": 2250934,
+      "2020-04-21|cart": 110436,
+      "2020-04-21|purchase": 29,
+      "2020-04-21|view": 2279297
+    },
+    "rows_by_utc_month_and_type": {
+      "2019-10|cart": 831193,
+      "2019-10|purchase": 742525,
+      "2019-10|view": 40467498,
+      "2019-11|cart": 2270260,
+      "2019-11|purchase": 916779,
+      "2019-11|view": 57346922,
+      "2019-12|cart": 3033520,
+      "2019-12|purchase": 1161846,
+      "2019-12|view": 62239906,
+      "2020-01|cart": 2215240,
+      "2020-01|purchase": 834769,
+      "2020-01|view": 49901299,
+      "2020-02|cart": 2327985,
+      "2020-02|purchase": 907810,
+      "2020-02|view": 50105604,
+      "2020-03|cart": 2509076,
+      "2020-03|purchase": 1024471,
+      "2020-03|view": 51733805,
+      "2020-04|cart": 2677253,
+      "2020-04|purchase": 966488,
+      "2020-04|view": 57016978
+    }
+  },
+  "cohort": {
+    "events": 7734928,
+    "users": 39898,
+    "products": 194756,
+    "user_product_pairs": 2814817,
+    "window_active_users": 8885185,
+    "rows_by_utc_month_and_type": {
+      "2020-01|cart": 305542,
+      "2020-01|purchase": 186419,
+      "2020-01|view": 2131937,
+      "2020-02|cart": 301718,
+      "2020-02|purchase": 205530,
+      "2020-02|view": 2184734,
+      "2020-03|cart": 265752,
+      "2020-03|purchase": 181874,
+      "2020-03|view": 1971422
+    },
+    "min_event_time_utc": "2020-01-01 00:00:09",
+    "max_event_time_utc": "2020-03-31 23:59:29"
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "status": "VERIFIED",
+  "run_id": 937833205197786,
+  "task_run_ids": [
+    947777628451287
+  ],
+  "run_page_url": "https://<workspace-host>/?o=<workspace-id>#job/623537603652134/run/937833205197786",
+  "target": "customer_behavior_data.gold.events_jan_mar_recurring_buyers",
+  "source": "customer_behavior_data.gold.events_filtered",
+  "source_version": 3,
+  "target_version": 0,
+  "population": [
+    {
+      "all_window_active_users": "8885185",
+      "eligible_users": "39898",
+      "eligible_percentage": "0.44903960919216"
+    }
+  ],
+  "audit": [
+    {
+      "events": "7734928",
+      "users": "39898",
+      "null_events": "0",
+      "out_of_window": "0",
+      "excluded_events": "0",
+      "unexpected_types": "0",
+      "min_time": "2020-01-01T00:00:09.000Z",
+      "max_time": "2020-03-31T23:59:29.000Z"
+    }
+  ],
+  "monthly_counts": [
+    {
+      "month": "2020-01",
+      "event_type": "cart",
+      "expected_events": "305542",
+      "actual_events": "305542"
+    },
+    {
+      "month": "2020-01",
+      "event_type": "purchase",
+      "expected_events": "186419",
+      "actual_events": "186419"
+    },
+    {
+      "month": "2020-01",
+      "event_type": "view",
+      "expected_events": "2131937",
+      "actual_events": "2131937"
+    },
+    {
+      "month": "2020-02",
+      "event_type": "cart",
+      "expected_events": "301718",
+      "actual_events": "301718"
+    },
+    {
+      "month": "2020-02",
+      "event_type": "purchase",
+      "expected_events": "205530",
+      "actual_events": "205530"
+    },
+    {
+      "month": "2020-02",
+      "event_type": "view",
+      "expected_events": "2184734",
+      "actual_events": "2184734"
+    },
+    {
+      "month": "2020-03",
+      "event_type": "cart",
+      "expected_events": "265752",
+      "actual_events": "265752"
+    },
+    {
+      "month": "2020-03",
+      "event_type": "purchase",
+      "expected_events": "181874",
+      "actual_events": "181874"
+    },
+    {
+      "month": "2020-03",
+      "event_type": "view",
+      "expected_events": "1971422",
+      "actual_events": "1971422"
+    }
+  ],
+  "overlap": [
+    {
+      "shared_users": "13691",
+      "jan_mar_only": "26207",
+      "feb_apr_only": "16009",
+      "feb_apr_users": "29700"
+    }
+  ],
+  "checks": [
+    {
+      "check": "Exact eligible user set",
+      "passed": true
+    },
+    {
+      "check": "Eligible count reconciles",
+      "passed": true
+    },
+    {
+      "check": "null_events",
+      "passed": true
+    },
+    {
+      "check": "out_of_window",
+      "passed": true
+    },
+    {
+      "check": "excluded_events",
+      "passed": true
+    },
+    {
+      "check": "unexpected_types",
+      "passed": true
+    },
+    {
+      "check": "Saved users reconcile",
+      "passed": true
+    },
+    {
+      "check": "Every saved user purchased in all three months",
+      "passed": true
+    },
+    {
+      "check": "Nine month/type cells",
+      "passed": true
+    },
+    {
+      "check": "2020-01 cart",
+      "passed": true
+    },
+    {
+      "check": "2020-01 purchase",
+      "passed": true
+    },
+    {
+      "check": "2020-01 view",
+      "passed": true
+    },
+    {
+      "check": "2020-02 cart",
+      "passed": true
+    },
+    {
+      "check": "2020-02 purchase",
+      "passed": true
+    },
+    {
+      "check": "2020-02 view",
+      "passed": true
+    },
+    {
+      "check": "2020-03 cart",
+      "passed": true
+    },
+    {
+      "check": "2020-03 purchase",
+      "passed": true
+    },
+    {
+      "check": "2020-03 view",
+      "passed": true
+    },
+    {
+      "check": "Month/type counts sum to table",
+      "passed": true
+    },
+    {
+      "check": "Exact event multiplicities",
+      "passed": true
+    },
+    {
+      "check": "Existing cohort 29700",
+      "passed": true
+    },
+    {
+      "check": "Overlap reconciles",
+      "passed": true
+    },
+    {
+      "check": "Source history unchanged",
+      "passed": true
+    },
+    {
+      "check": "Source metadata unchanged",
+      "passed": true
+    },
+    {
+      "check": "Deployed notebook unchanged",
+      "passed": true
+    }
+  ],
+  "workspace": "/Users/<your-user>/customer_behavior_gold/recurring_buyers_jan_mar",
+  "notebook_sha256": "0e3edb20c7798e064a3cba59479178bdd7bc9cc6789dc13ff70fdbbb93d72980",
+  "limitations": [
+    "Future-selected Jan\u2013Mar purchase cohort; not representative of all customers.",
+    "January 2 exclusion retained; no requirement on April.",
+    "Job run history retention is limited; local raw receipts retained.",
+    "Existing January worker files and table untouched."
+  ],
+  "sql_statements": {
+    "cohort_overlap": "01f1ece9-e386-1d12-8290-28696e713bd9",
+    "every_user_purchase_months": "01f1ece9-db56-1a37-a03c-b1af77148477",
+    "feb_apr_history_readonly": "01f1ece9-e279-1f29-b9f3-f5783a6e74ad",
+    "independent_event_multiset": "01f1ece9-df5a-12f7-927d-f6d621216983",
+    "independent_population": "01f1ece9-d647-1aed-bc3d-c2252a241cdb",
+    "independent_user_full_match": "01f1ece9-d823-161f-a773-cf7fc1c99620",
+    "inventory_before": "01f1ece9-8261-1cce-8292-91f934aa6bb0",
+    "inventory_immediate_pre_submit": "01f1ece9-a541-1c70-b07d-35e4a89cc80e",
+    "monthly_category_full_match": "01f1ece9-dc39-1a31-8510-bb58c7764066",
+    "source_detail_after": "01f1ece9-e672-1ed0-aa4d-67520539211a",
+    "source_detail_before": "01f1ece9-8532-175b-b877-001f9d16b363",
+    "source_frozen_audit": "01f1ece9-a6a4-11de-8cf7-92c964dd8de3",
+    "source_history_after": "01f1ece9-e569-1140-82ca-c7533966a82f",
+    "source_history_before": "01f1ece9-8418-1a68-bc70-84f8c86300dc",
+    "source_schema": "01f1ece9-8382-157f-ac9d-fc28521accb0",
+    "target_columns": "01f1ece9-d564-1faa-9b3b-8df613dd83b7",
+    "target_detail": "01f1ece9-d43c-175d-889f-1f9c77966fa2",
+    "target_history": "01f1ece9-d309-194d-81df-11859f58f994",
+    "target_saved_audit": "01f1ece9-da35-1bcc-87f6-ed7e3e2807e9",
+    "target_schema": "01f1ece9-d4d4-1f03-8cc3-9081c8190870",
+    "warehouse_timezone": "01f1ece9-a612-1b3e-bc10-d75f00e905d5"
+  }
+}

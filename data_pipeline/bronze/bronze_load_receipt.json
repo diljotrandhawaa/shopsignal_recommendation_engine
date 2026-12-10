@@ -1,0 +1,58 @@
+[
+  {
+    "table": "customer_behavior_data.bronze.events_2019_oct",
+    "source": "s3://rees-46-ecommerce-activity/raw/2019-Oct.csv.gz",
+    "source_bytes": 1741928540,
+    "rows": 42448764,
+    "format": "delta",
+    "location": ""
+  },
+  {
+    "table": "customer_behavior_data.bronze.events_2019_nov",
+    "source": "s3://rees-46-ecommerce-activity/raw/2019-Nov.csv.gz",
+    "source_bytes": 2890421023,
+    "rows": 67501979,
+    "format": "delta",
+    "location": ""
+  },
+  {
+    "table": "customer_behavior_data.bronze.events_2019_dec",
+    "source": "s3://rees-46-ecommerce-activity/raw/2019-Dec.csv.gz",
+    "source_bytes": 2951549375,
+    "rows": 67542878,
+    "format": "delta",
+    "location": ""
+  },
+  {
+    "table": "customer_behavior_data.bronze.events_2020_jan",
+    "source": "s3://rees-46-ecommerce-activity/raw/2020-Jan.csv.gz",
+    "source_bytes": 2390063923,
+    "rows": 55967041,
+    "format": "delta",
+    "location": ""
+  },
+  {
+    "table": "customer_behavior_data.bronze.events_2020_feb",
+    "source": "s3://rees-46-ecommerce-activity/raw/2020-Feb.csv.gz",
+    "source_bytes": 2347087112,
+    "rows": 55318565,
+    "format": "delta",
+    "location": ""
+  },
+  {
+    "table": "customer_behavior_data.bronze.events_2020_mar",
+    "source": "s3://rees-46-ecommerce-activity/raw/2020-Mar.csv.gz",
+    "source_bytes": 2417362205,
+    "rows": 56341241,
+    "format": "delta",
+    "location": ""
+  },
+  {
+    "table": "customer_behavior_data.bronze.events_2020_apr",
+    "source": "s3://rees-46-ecommerce-activity/raw/2020-Apr.csv.gz",
+    "source_bytes": 2929933389,
+    "rows": 66589268,
+    "format": "delta",
+    "location": ""
+  }
+]
