@@ -1,0 +1,52 @@
+# Databricks Asset Bundle for the raw -> gold pipeline (5 notebook tasks, serverless).
+# NOT deployed by us. A teammate deploys it in THEIR workspace:
+#   databricks bundle validate -t dev
+#   databricks bundle deploy   -t dev --var="catalog=<their_catalog>" --var="source_path=/Volumes/<cat>/<schema>/<vol>/"
+#   databricks bundle run raw_to_gold -t dev
+bundle:
+  name: raw_to_gold
+
+include:
+  - resources/*.yml
+
+# Defaults = our workspace values (see pipeline_config.DEFAULTS). Override with --var="name=value".
+variables:
+  source_path:
+    description: S3 prefix or UC volume folder (trailing slash) holding the 7 monthly CSV files
+    default: s3://rees-46-ecommerce-activity/raw/
+  file_name_pattern:
+    description: File name per month; {month} becomes 2019-Oct ... 2020-Apr
+    default: "{month}.csv.gz"
+  catalog:
+    description: Unity Catalog catalog that receives all tables
+    default: customer_behavior_data
+  bronze_schema:
+    default: bronze
+  silver_schema:
+    default: silver
+  gold_schema:
+    default: gold
+  bronze_table_prefix:
+    default: events_
+  silver_table:
+    default: events
+  rejects_table:
+    default: events_rejected
+  dedup_table:
+    default: events_dedup
+  filtered_table:
+    default: events_filtered
+  cohort_table:
+    default: events_jan_mar_recurring_buyers
+  silver_report_path:
+    description: UC volume folder for Silver JSON reports; empty string = print only
+    default: /Volumes/customer_behavior_data/default/customer_behavior_data/silver_load
+  mode:
+    description: create_only (refuse existing tables, like the originals) or overwrite
+    default: create_only
+
+targets:
+  dev:
+    mode: development
+    default: true
+    # workspace.host comes from the teammate's CLI profile (databricks auth login / ~/.databrickscfg).

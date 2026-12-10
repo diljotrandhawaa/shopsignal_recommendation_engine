@@ -1,0 +1,53 @@
+# Job: raw CSVs -> Bronze -> Silver -> Silver dedup -> Gold filtered -> Gold Jan-Mar recurring buyers.
+# Serverless: no cluster/new_cluster/job_cluster_key is set, so notebook tasks run on serverless compute
+# (the only compute on Databricks Free Edition). Job parameters are pushed to every task and land in the
+# notebook widgets of the same name.
+resources:
+  jobs:
+    raw_to_gold:
+      name: raw_to_gold_jan_mar_recurring_buyers
+      max_concurrent_runs: 1
+      timeout_seconds: 14400
+      parameters:
+        - {name: source_path, default: "${var.source_path}"}
+        - {name: file_name_pattern, default: "${var.file_name_pattern}"}
+        - {name: catalog, default: "${var.catalog}"}
+        - {name: bronze_schema, default: "${var.bronze_schema}"}
+        - {name: silver_schema, default: "${var.silver_schema}"}
+        - {name: gold_schema, default: "${var.gold_schema}"}
+        - {name: bronze_table_prefix, default: "${var.bronze_table_prefix}"}
+        - {name: silver_table, default: "${var.silver_table}"}
+        - {name: rejects_table, default: "${var.rejects_table}"}
+        - {name: dedup_table, default: "${var.dedup_table}"}
+        - {name: filtered_table, default: "${var.filtered_table}"}
+        - {name: cohort_table, default: "${var.cohort_table}"}
+        - {name: silver_report_path, default: "${var.silver_report_path}"}
+        - {name: dedup_source_version, default: latest}
+        - {name: filter_source_version, default: latest}
+        - {name: cohort_source_version, default: latest}
+        - {name: mode, default: "${var.mode}"}
+      tasks:
+        - task_key: bronze_load
+          notebook_task:
+            notebook_path: ../01_bronze_load.py
+          max_retries: 0
+        - task_key: silver_events
+          depends_on: [{task_key: bronze_load}]
+          notebook_task:
+            notebook_path: ../02_silver_events.py
+          max_retries: 0
+        - task_key: silver_dedup
+          depends_on: [{task_key: silver_events}]
+          notebook_task:
+            notebook_path: ../03_silver_dedup.py
+          max_retries: 0
+        - task_key: gold_filter_days
+          depends_on: [{task_key: silver_dedup}]
+          notebook_task:
+            notebook_path: ../04_gold_filter_days.py
+          max_retries: 0
+        - task_key: gold_recurring_buyers_jan_mar
+          depends_on: [{task_key: gold_filter_days}]
+          notebook_task:
+            notebook_path: ../05_gold_recurring_buyers_jan_mar.py
+          max_retries: 0
