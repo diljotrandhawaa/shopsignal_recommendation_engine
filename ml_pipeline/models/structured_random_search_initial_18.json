@@ -1,0 +1,470 @@
+{
+  "status": "candidates_only_not_executed",
+  "design": "Seeded constrained randomized subset of saved 162-candidate space; balanced marginal counts and optimized pairwise level coverage; not independent uniform random draws",
+  "seed": 2262026,
+  "trial_count": 18,
+  "source_catalog": "C:\\Users\\<your-user>\\OneDrive\\Desktop\\data 226 final project\\models\\search_candidates_162.json",
+  "search_attempts": 92,
+  "pairwise_coverage": {
+    "0-1": 9,
+    "0-2": 9,
+    "0-3": 9,
+    "0-4": 6,
+    "1-2": 9,
+    "1-3": 9,
+    "1-4": 6,
+    "2-3": 9,
+    "2-4": 6,
+    "3-4": 6
+  },
+  "marginal_counts": {
+    "event_weights": {
+      "0": 6,
+      "1": 6,
+      "2": 6
+    },
+    "recency": {
+      "0": 6,
+      "1": 6,
+      "2": 6
+    },
+    "compression": {
+      "0": 6,
+      "1": 6,
+      "2": 6
+    },
+    "alpha": {
+      "0": 6,
+      "1": 6,
+      "2": 6
+    },
+    "rank": {
+      "0": 9,
+      "1": 9
+    }
+  },
+  "fixed_als": {
+    "regParam": 0.1,
+    "maxIter": 10,
+    "nonnegative": false,
+    "implicitPrefs": true,
+    "seed": -7777456287253977377
+  },
+  "scope_note": "Only rank and alpha vary among ALS parameters; regParam/maxIter/nonnegative fixed. No new continuous ranges or normalization introduced. Preserved existing recipe first. This screens interactions but cannot estimate all effects or guarantee optimum.",
+  "trials": [
+    {
+      "candidate_id": "candidate_043",
+      "event_weights": {
+        "view": 1,
+        "cart": 7,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 7.0
+      },
+      "purchase_half_life_exact": {
+        "numerator": 7,
+        "denominator": 1,
+        "basis": "existing"
+      },
+      "compression": "sqrt",
+      "alpha": 1,
+      "rank": 10,
+      "trial_id": "initial_01",
+      "status": "proposed_not_executed"
+    },
+    {
+      "candidate_id": "candidate_082",
+      "event_weights": {
+        "view": 1,
+        "cart": 5,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 5.830477999706353
+      },
+      "purchase_half_life_exact": {
+        "numerator": 43110031919,
+        "denominator": 7393910400,
+        "basis": "mean"
+      },
+      "compression": "sqrt",
+      "alpha": 5,
+      "rank": 20,
+      "trial_id": "initial_02",
+      "status": "proposed_not_executed"
+    },
+    {
+      "candidate_id": "candidate_039",
+      "event_weights": {
+        "view": 1,
+        "cart": 7,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 7.0
+      },
+      "purchase_half_life_exact": {
+        "numerator": 7,
+        "denominator": 1,
+        "basis": "existing"
+      },
+      "compression": "none",
+      "alpha": 5,
+      "rank": 10,
+      "trial_id": "initial_03",
+      "status": "proposed_not_executed"
+    },
+    {
+      "candidate_id": "candidate_110",
+      "event_weights": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 1.2859606481481483
+      },
+      "purchase_half_life_exact": {
+        "numerator": 111107,
+        "denominator": 86400,
+        "basis": "median"
+      },
+      "compression": "none",
+      "alpha": 1,
+      "rank": 20,
+      "trial_id": "initial_04",
+      "status": "proposed_not_executed"
+    },
+    {
+      "candidate_id": "candidate_087",
+      "event_weights": {
+        "view": 1,
+        "cart": 5,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 5.830477999706353
+      },
+      "purchase_half_life_exact": {
+        "numerator": 43110031919,
+        "denominator": 7393910400,
+        "basis": "mean"
+      },
+      "compression": "log1p",
+      "alpha": 5,
+      "rank": 10,
+      "trial_id": "initial_05",
+      "status": "proposed_not_executed"
+    },
+    {
+      "candidate_id": "candidate_140",
+      "event_weights": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 5.830477999706353
+      },
+      "purchase_half_life_exact": {
+        "numerator": 43110031919,
+        "denominator": 7393910400,
+        "basis": "mean"
+      },
+      "compression": "log1p",
+      "alpha": 1,
+      "rank": 20,
+      "trial_id": "initial_06",
+      "status": "proposed_not_executed"
+    },
+    {
+      "candidate_id": "candidate_006",
+      "event_weights": {
+        "view": 1,
+        "cart": 7,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 1.2859606481481483
+      },
+      "purchase_half_life_exact": {
+        "numerator": 111107,
+        "denominator": 86400,
+        "basis": "median"
+      },
+      "compression": "none",
+      "alpha": 10,
+      "rank": 20,
+      "trial_id": "initial_07",
+      "status": "proposed_not_executed"
+    },
+    {
+      "candidate_id": "candidate_065",
+      "event_weights": {
+        "view": 1,
+        "cart": 5,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 1.2859606481481483
+      },
+      "purchase_half_life_exact": {
+        "numerator": 111107,
+        "denominator": 86400,
+        "basis": "median"
+      },
+      "compression": "sqrt",
+      "alpha": 10,
+      "rank": 10,
+      "trial_id": "initial_08",
+      "status": "proposed_not_executed"
+    },
+    {
+      "candidate_id": "candidate_054",
+      "event_weights": {
+        "view": 1,
+        "cart": 7,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 7.0
+      },
+      "purchase_half_life_exact": {
+        "numerator": 7,
+        "denominator": 1,
+        "basis": "existing"
+      },
+      "compression": "log1p",
+      "alpha": 10,
+      "rank": 20,
+      "trial_id": "initial_09",
+      "status": "proposed_not_executed"
+    },
+    {
+      "candidate_id": "candidate_138",
+      "event_weights": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 5.830477999706353
+      },
+      "purchase_half_life_exact": {
+        "numerator": 43110031919,
+        "denominator": 7393910400,
+        "basis": "mean"
+      },
+      "compression": "sqrt",
+      "alpha": 10,
+      "rank": 20,
+      "trial_id": "initial_10",
+      "status": "proposed_not_executed"
+    },
+    {
+      "candidate_id": "candidate_073",
+      "event_weights": {
+        "view": 1,
+        "cart": 5,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 5.830477999706353
+      },
+      "purchase_half_life_exact": {
+        "numerator": 43110031919,
+        "denominator": 7393910400,
+        "basis": "mean"
+      },
+      "compression": "none",
+      "alpha": 1,
+      "rank": 10,
+      "trial_id": "initial_11",
+      "status": "proposed_not_executed"
+    },
+    {
+      "candidate_id": "candidate_064",
+      "event_weights": {
+        "view": 1,
+        "cart": 5,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 1.2859606481481483
+      },
+      "purchase_half_life_exact": {
+        "numerator": 111107,
+        "denominator": 86400,
+        "basis": "median"
+      },
+      "compression": "sqrt",
+      "alpha": 5,
+      "rank": 20,
+      "trial_id": "initial_12",
+      "status": "proposed_not_executed"
+    },
+    {
+      "candidate_id": "candidate_031",
+      "event_weights": {
+        "view": 1,
+        "cart": 7,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 5.830477999706353
+      },
+      "purchase_half_life_exact": {
+        "numerator": 43110031919,
+        "denominator": 7393910400,
+        "basis": "mean"
+      },
+      "compression": "log1p",
+      "alpha": 1,
+      "rank": 10,
+      "trial_id": "initial_13",
+      "status": "proposed_not_executed"
+    },
+    {
+      "candidate_id": "candidate_125",
+      "event_weights": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 1.2859606481481483
+      },
+      "purchase_half_life_exact": {
+        "numerator": 111107,
+        "denominator": 86400,
+        "basis": "median"
+      },
+      "compression": "log1p",
+      "alpha": 10,
+      "rank": 10,
+      "trial_id": "initial_14",
+      "status": "proposed_not_executed"
+    },
+    {
+      "candidate_id": "candidate_113",
+      "event_weights": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 1.2859606481481483
+      },
+      "purchase_half_life_exact": {
+        "numerator": 111107,
+        "denominator": 86400,
+        "basis": "median"
+      },
+      "compression": "none",
+      "alpha": 10,
+      "rank": 10,
+      "trial_id": "initial_15",
+      "status": "proposed_not_executed"
+    },
+    {
+      "candidate_id": "candidate_091",
+      "event_weights": {
+        "view": 1,
+        "cart": 5,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 7.0
+      },
+      "purchase_half_life_exact": {
+        "numerator": 7,
+        "denominator": 1,
+        "basis": "existing"
+      },
+      "compression": "none",
+      "alpha": 1,
+      "rank": 10,
+      "trial_id": "initial_16",
+      "status": "proposed_not_executed"
+    },
+    {
+      "candidate_id": "candidate_052",
+      "event_weights": {
+        "view": 1,
+        "cart": 7,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 7.0
+      },
+      "purchase_half_life_exact": {
+        "numerator": 7,
+        "denominator": 1,
+        "basis": "existing"
+      },
+      "compression": "log1p",
+      "alpha": 5,
+      "rank": 20,
+      "trial_id": "initial_17",
+      "status": "proposed_not_executed"
+    },
+    {
+      "candidate_id": "candidate_154",
+      "event_weights": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 1,
+        "purchase": 7.0
+      },
+      "purchase_half_life_exact": {
+        "numerator": 7,
+        "denominator": 1,
+        "basis": "existing"
+      },
+      "compression": "sqrt",
+      "alpha": 5,
+      "rank": 20,
+      "trial_id": "initial_18",
+      "status": "proposed_not_executed"
+    }
+  ]
+}

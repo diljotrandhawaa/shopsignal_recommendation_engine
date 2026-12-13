@@ -1,0 +1,392 @@
+[
+ {
+  "trial_id": "round2_16",
+  "candidate_id": "round2_16",
+  "event_weights": {
+   "view": 1,
+   "cart": 5,
+   "purchase": 10
+  },
+  "half_life_days": {
+   "view": 1,
+   "cart": 2,
+   "purchase": 12
+  },
+  "compression": "sqrt",
+  "alpha": 5,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "nonnegative": false,
+  "implicitPrefs": true,
+  "seed": -7777456287253977377,
+  "numUserBlocks": 10,
+  "numItemBlocks": 10,
+  "checkpointInterval": 10,
+  "coldStartStrategy": "nan"
+ },
+ {
+  "trial_id": "round2_17",
+  "candidate_id": "round2_17",
+  "event_weights": {
+   "view": 1,
+   "cart": 5,
+   "purchase": 10
+  },
+  "half_life_days": {
+   "view": 1,
+   "cart": 3,
+   "purchase": 12
+  },
+  "compression": "sqrt",
+  "alpha": 5,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "nonnegative": false,
+  "implicitPrefs": true,
+  "seed": -7777456287253977377,
+  "numUserBlocks": 10,
+  "numItemBlocks": 10,
+  "checkpointInterval": 10,
+  "coldStartStrategy": "nan"
+ },
+ {
+  "trial_id": "round2_18",
+  "candidate_id": "round2_18",
+  "event_weights": {
+   "view": 1,
+   "cart": 5,
+   "purchase": 10
+  },
+  "half_life_days": {
+   "view": 1,
+   "cart": 4,
+   "purchase": 12
+  },
+  "compression": "sqrt",
+  "alpha": 5,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "nonnegative": false,
+  "implicitPrefs": true,
+  "seed": -7777456287253977377,
+  "numUserBlocks": 10,
+  "numItemBlocks": 10,
+  "checkpointInterval": 10,
+  "coldStartStrategy": "nan"
+ },
+ {
+  "trial_id": "round2_19",
+  "candidate_id": "round2_19",
+  "event_weights": {
+   "view": 1,
+   "cart": 6,
+   "purchase": 10
+  },
+  "half_life_days": {
+   "view": 1,
+   "cart": 2,
+   "purchase": 10
+  },
+  "compression": "sqrt",
+  "alpha": 5,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "nonnegative": false,
+  "implicitPrefs": true,
+  "seed": -7777456287253977377,
+  "numUserBlocks": 10,
+  "numItemBlocks": 10,
+  "checkpointInterval": 10,
+  "coldStartStrategy": "nan"
+ },
+ {
+  "trial_id": "round2_20",
+  "candidate_id": "round2_20",
+  "event_weights": {
+   "view": 1,
+   "cart": 6,
+   "purchase": 10
+  },
+  "half_life_days": {
+   "view": 1,
+   "cart": 3,
+   "purchase": 10
+  },
+  "compression": "sqrt",
+  "alpha": 5,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "nonnegative": false,
+  "implicitPrefs": true,
+  "seed": -7777456287253977377,
+  "numUserBlocks": 10,
+  "numItemBlocks": 10,
+  "checkpointInterval": 10,
+  "coldStartStrategy": "nan"
+ },
+ {
+  "trial_id": "round2_21",
+  "candidate_id": "round2_21",
+  "event_weights": {
+   "view": 1,
+   "cart": 6,
+   "purchase": 10
+  },
+  "half_life_days": {
+   "view": 1,
+   "cart": 4,
+   "purchase": 10
+  },
+  "compression": "sqrt",
+  "alpha": 5,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "nonnegative": false,
+  "implicitPrefs": true,
+  "seed": -7777456287253977377,
+  "numUserBlocks": 10,
+  "numItemBlocks": 10,
+  "checkpointInterval": 10,
+  "coldStartStrategy": "nan"
+ },
+ {
+  "trial_id": "round2_22",
+  "candidate_id": "round2_22",
+  "event_weights": {
+   "view": 1,
+   "cart": 6,
+   "purchase": 10
+  },
+  "half_life_days": {
+   "view": 1,
+   "cart": 2,
+   "purchase": 12
+  },
+  "compression": "sqrt",
+  "alpha": 5,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "nonnegative": false,
+  "implicitPrefs": true,
+  "seed": -7777456287253977377,
+  "numUserBlocks": 10,
+  "numItemBlocks": 10,
+  "checkpointInterval": 10,
+  "coldStartStrategy": "nan"
+ },
+ {
+  "trial_id": "round2_23",
+  "candidate_id": "round2_23",
+  "event_weights": {
+   "view": 1,
+   "cart": 6,
+   "purchase": 10
+  },
+  "half_life_days": {
+   "view": 1,
+   "cart": 3,
+   "purchase": 12
+  },
+  "compression": "sqrt",
+  "alpha": 5,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "nonnegative": false,
+  "implicitPrefs": true,
+  "seed": -7777456287253977377,
+  "numUserBlocks": 10,
+  "numItemBlocks": 10,
+  "checkpointInterval": 10,
+  "coldStartStrategy": "nan"
+ },
+ {
+  "trial_id": "round2_24",
+  "candidate_id": "round2_24",
+  "event_weights": {
+   "view": 1,
+   "cart": 6,
+   "purchase": 10
+  },
+  "half_life_days": {
+   "view": 1,
+   "cart": 4,
+   "purchase": 12
+  },
+  "compression": "sqrt",
+  "alpha": 5,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "nonnegative": false,
+  "implicitPrefs": true,
+  "seed": -7777456287253977377,
+  "numUserBlocks": 10,
+  "numItemBlocks": 10,
+  "checkpointInterval": 10,
+  "coldStartStrategy": "nan"
+ },
+ {
+  "trial_id": "round2_25",
+  "candidate_id": "round2_25",
+  "event_weights": {
+   "view": 1,
+   "cart": 7,
+   "purchase": 10
+  },
+  "half_life_days": {
+   "view": 1,
+   "cart": 2,
+   "purchase": 10
+  },
+  "compression": "sqrt",
+  "alpha": 5,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "nonnegative": false,
+  "implicitPrefs": true,
+  "seed": -7777456287253977377,
+  "numUserBlocks": 10,
+  "numItemBlocks": 10,
+  "checkpointInterval": 10,
+  "coldStartStrategy": "nan"
+ },
+ {
+  "trial_id": "round2_26",
+  "candidate_id": "round2_26",
+  "event_weights": {
+   "view": 1,
+   "cart": 7,
+   "purchase": 10
+  },
+  "half_life_days": {
+   "view": 1,
+   "cart": 3,
+   "purchase": 10
+  },
+  "compression": "sqrt",
+  "alpha": 5,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "nonnegative": false,
+  "implicitPrefs": true,
+  "seed": -7777456287253977377,
+  "numUserBlocks": 10,
+  "numItemBlocks": 10,
+  "checkpointInterval": 10,
+  "coldStartStrategy": "nan"
+ },
+ {
+  "trial_id": "round2_27",
+  "candidate_id": "round2_27",
+  "event_weights": {
+   "view": 1,
+   "cart": 7,
+   "purchase": 10
+  },
+  "half_life_days": {
+   "view": 1,
+   "cart": 4,
+   "purchase": 10
+  },
+  "compression": "sqrt",
+  "alpha": 5,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "nonnegative": false,
+  "implicitPrefs": true,
+  "seed": -7777456287253977377,
+  "numUserBlocks": 10,
+  "numItemBlocks": 10,
+  "checkpointInterval": 10,
+  "coldStartStrategy": "nan"
+ },
+ {
+  "trial_id": "round2_28",
+  "candidate_id": "round2_28",
+  "event_weights": {
+   "view": 1,
+   "cart": 7,
+   "purchase": 10
+  },
+  "half_life_days": {
+   "view": 1,
+   "cart": 2,
+   "purchase": 12
+  },
+  "compression": "sqrt",
+  "alpha": 5,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "nonnegative": false,
+  "implicitPrefs": true,
+  "seed": -7777456287253977377,
+  "numUserBlocks": 10,
+  "numItemBlocks": 10,
+  "checkpointInterval": 10,
+  "coldStartStrategy": "nan"
+ },
+ {
+  "trial_id": "round2_29",
+  "candidate_id": "round2_29",
+  "event_weights": {
+   "view": 1,
+   "cart": 7,
+   "purchase": 10
+  },
+  "half_life_days": {
+   "view": 1,
+   "cart": 3,
+   "purchase": 12
+  },
+  "compression": "sqrt",
+  "alpha": 5,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "nonnegative": false,
+  "implicitPrefs": true,
+  "seed": -7777456287253977377,
+  "numUserBlocks": 10,
+  "numItemBlocks": 10,
+  "checkpointInterval": 10,
+  "coldStartStrategy": "nan"
+ },
+ {
+  "trial_id": "round2_30",
+  "candidate_id": "round2_30",
+  "event_weights": {
+   "view": 1,
+   "cart": 7,
+   "purchase": 10
+  },
+  "half_life_days": {
+   "view": 1,
+   "cart": 4,
+   "purchase": 12
+  },
+  "compression": "sqrt",
+  "alpha": 5,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "nonnegative": false,
+  "implicitPrefs": true,
+  "seed": -7777456287253977377,
+  "numUserBlocks": 10,
+  "numItemBlocks": 10,
+  "checkpointInterval": 10,
+  "coldStartStrategy": "nan"
+ }
+]

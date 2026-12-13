@@ -1,0 +1,62 @@
+{
+  "inner_run_id": 503329782633918,
+  "evaluation_task_run_id": 553564878947400,
+  "evaluation_output": {
+    "status": "completed",
+    "split_id": "chrono_20200308",
+    "round": "round3",
+    "trial_id": "round3_47",
+    "result_rows": 4061,
+    "headline": {
+      "any_interaction_precision_at_20": 0.07790117079889969,
+      "any_interaction_recall_at_20": 0.23462530109284022,
+      "any_interaction_hit_rate_at_20": 0.6141241965105602,
+      "any_interaction_ndcg_at_20": 0.20320710596051156,
+      "any_interaction_map_at_20": 0.12142196252104065,
+      "any_interaction_mrr_at_20": 0.325141078954341,
+      "purchase_precision_at_20": 0.039201870095168505,
+      "purchase_recall_at_20": 0.3441972327650861,
+      "purchase_hit_rate_at_20": 0.47997996326598763,
+      "purchase_ndcg_at_20": 0.22170329204396466,
+      "purchase_map_at_20": 0.1544848068808997,
+      "purchase_mrr_at_20": 0.23180422641380422,
+      "cart_precision_at_20": 0.042539401736885835,
+      "cart_recall_at_20": 0.33028982290350817,
+      "cart_hit_rate_at_20": 0.49543261498874236,
+      "cart_ndcg_at_20": 0.21962748803465496,
+      "cart_map_at_20": 0.1503779061580426,
+      "cart_mrr_at_20": 0.24254472472850852,
+      "view_precision_at_20": 0.07782290470723466,
+      "view_recall_at_20": 0.23442976434205504,
+      "view_hit_rate_at_20": 0.6138633754305396,
+      "view_ndcg_at_20": 0.20298484888296503,
+      "view_map_at_20": 0.12125624209992146,
+      "view_mrr_at_20": 0.3247983224922129,
+      "graded_any_interaction_ndcg_at_20": 0.20691669063222629,
+      "union_fixed_ndcg_at_20": 0.2032071059605113,
+      "union_fixed_hit_rate_at_20": 0.6141241965105602,
+      "catalog_fraction_at_20": 0.009481023699708671
+    },
+    "timings": {
+      "load_seconds": 6.433666045000109,
+      "load_breakdown": {
+        "recs_topandas_seconds": 0.8322699000000284,
+        "recs_build_seconds": 0.07811184500019408,
+        "targets_topandas_seconds": 1.606834089999893,
+        "targets_build_seconds": 0.9624697309998282,
+        "history_topandas_seconds": 1.622257768999816,
+        "history_build_seconds": 1.3315471680000428
+      },
+      "metric_seconds": 86.11486566400004,
+      "write_seconds": 5.429270824000014,
+      "notebook_wall_seconds": 98.73286889899987
+    },
+    "started_at_utc": "2026-12-02T06:45:32.092463+00:00"
+  },
+  "state": {
+    "life_cycle_state": "TERMINATED",
+    "result_state": "SUCCESS",
+    "state_message": "",
+    "user_cancelled_or_timedout": false
+  }
+}

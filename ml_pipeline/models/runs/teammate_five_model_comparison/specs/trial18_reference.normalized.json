@@ -1,0 +1,26 @@
+{
+  "trial_id": "trial18_reference",
+  "label": "Round 1 Trial 18 recipe (our reference): weights 1/3/10, half-lives 1/1/7 days, sqrt after sum, alpha 5, rank 20",
+  "event_weights": {
+    "view": 1.0,
+    "cart": 3.0,
+    "purchase": 10.0
+  },
+  "half_life_days": {
+    "view": 1.0,
+    "cart": 1.0,
+    "purchase": 7.0
+  },
+  "compression": "sqrt",
+  "alpha": 5.0,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "seed": -7777456287253977377,
+  "numUserBlocks": 10,
+  "numItemBlocks": 10,
+  "nonnegative": false,
+  "checkpointInterval": 10,
+  "coldStartStrategy": "nan",
+  "implicitPrefs": true
+}

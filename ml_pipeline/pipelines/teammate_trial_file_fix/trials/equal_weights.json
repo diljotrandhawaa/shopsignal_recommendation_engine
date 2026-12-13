@@ -1,0 +1,20 @@
+{
+  "trial_id": "equal_weights",
+  "label": "Equal importance: views, carts, purchases",
+  "event_weights": {
+    "view": 1.0,
+    "cart": 1.0,
+    "purchase": 1.0
+  },
+  "half_life_days": {
+    "view": 1.0,
+    "cart": 1.0,
+    "purchase": 7.0
+  },
+  "compression": "sqrt",
+  "alpha": 5.0,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "seed": -7777456287253977377
+}

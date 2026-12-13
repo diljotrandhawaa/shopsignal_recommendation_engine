@@ -1,0 +1,262 @@
+{
+  "population": 29945,
+  "catalog": 175403,
+  "dot_products": 5252442835,
+  "selected_provisional_batch": [
+    128,
+    32768
+  ],
+  "per_configuration": [
+    {
+      "batch": [
+        64,
+        8192
+      ],
+      "measured_points": [
+        {
+          "users": 100,
+          "replicates": [
+            0.9014326790002087,
+            0.7602646240000013,
+            0.6093050330000551
+          ],
+          "median": 0.7602646240000013
+        },
+        {
+          "users": 500,
+          "replicates": [
+            3.561551277999797,
+            4.282412627999975,
+            3.950337322999985
+          ],
+          "median": 3.950337322999985
+        }
+      ],
+      "affine_ols_slope_seconds_per_user": 0.00797518174749996,
+      "affine_ols_intercept_seconds": -0.03725355074999529,
+      "affine_ols_projected_seconds": 238.77956387813634,
+      "adjacent_median_estimates": [
+        {
+          "from_users": 100,
+          "to_users": 500,
+          "slope": 0.007975181747499959,
+          "intercept": -0.03725355074999459,
+          "projected_seconds": 238.7795638781363
+        }
+      ],
+      "largest_sample_users": 500,
+      "largest_sample_throughput_projected_seconds": [
+        213.30130603940785,
+        256.47369229091845,
+        236.5857022744691
+      ],
+      "warning": "Same configuration only. Extrapolation, not full-population measurement, guarantee, confidence interval or monetary estimate. No zero clipping."
+    },
+    {
+      "batch": [
+        128,
+        16384
+      ],
+      "measured_points": [
+        {
+          "users": 100,
+          "replicates": [
+            0.4605604810001296,
+            0.5952676029999111,
+            0.5676612280001336
+          ],
+          "median": 0.5676612280001336
+        },
+        {
+          "users": 500,
+          "replicates": [
+            2.4572439179999037,
+            2.23082707399999,
+            2.5007943369998884
+          ],
+          "median": 2.4572439179999037
+        }
+      ],
+      "affine_ols_slope_seconds_per_user": 0.0047239567249994265,
+      "affine_ols_intercept_seconds": 0.09526555550019028,
+      "affine_ols_projected_seconds": 141.55414968560802,
+      "adjacent_median_estimates": [
+        {
+          "from_users": 100,
+          "to_users": 500,
+          "slope": 0.004723956724999426,
+          "intercept": 0.09526555550019106,
+          "projected_seconds": 141.554149685608
+        }
+      ],
+      "largest_sample_users": 500,
+      "largest_sample_throughput_projected_seconds": [
+        147.16433824901424,
+        133.6042334618594,
+        149.77257284292332
+      ],
+      "warning": "Same configuration only. Extrapolation, not full-population measurement, guarantee, confidence interval or monetary estimate. No zero clipping."
+    },
+    {
+      "batch": [
+        128,
+        32768
+      ],
+      "measured_points": [
+        {
+          "users": 100,
+          "replicates": [
+            0.3256918910001332,
+            0.40221846500003267,
+            0.44661511000003884
+          ],
+          "median": 0.40221846500003267
+        },
+        {
+          "users": 500,
+          "replicates": [
+            1.9312729390001095,
+            2.305904092999981,
+            1.7909808760000487
+          ],
+          "median": 1.9312729390001095
+        },
+        {
+          "users": 1000,
+          "replicates": [
+            3.929991909999899,
+            3.768060048000052,
+            3.80676491600002
+          ],
+          "median": 3.80676491600002
+        }
+      ],
+      "affine_ols_slope_seconds_per_user": 0.003781524249180307,
+      "affine_ols_intercept_seconds": 0.029939173770558044,
+      "affine_ols_projected_seconds": 113.26768281547486,
+      "adjacent_median_estimates": [
+        {
+          "from_users": 100,
+          "to_users": 500,
+          "slope": 0.003822636185000192,
+          "intercept": 0.019954846500013446,
+          "projected_seconds": 114.48879540633077
+        },
+        {
+          "from_users": 500,
+          "to_users": 1000,
+          "slope": 0.0037509839539998212,
+          "intercept": 0.055780962000199,
+          "projected_seconds": 112.37899546452485
+        }
+      ],
+      "largest_sample_users": 1000,
+      "largest_sample_throughput_projected_seconds": [
+        117.68360774494697,
+        112.83455813736155,
+        113.9935754096206
+      ],
+      "warning": "Same configuration only. Extrapolation, not full-population measurement, guarantee, confidence interval or monetary estimate. No zero clipping."
+    },
+    {
+      "batch": [
+        256,
+        16384
+      ],
+      "measured_points": [
+        {
+          "users": 100,
+          "replicates": [
+            0.38112224000019523,
+            0.4281778920001216,
+            0.5728524710000329
+          ],
+          "median": 0.4281778920001216
+        },
+        {
+          "users": 500,
+          "replicates": [
+            2.0264274869998644,
+            2.24124234299984,
+            1.8940265650001038
+          ],
+          "median": 2.0264274869998644
+        },
+        {
+          "users": 1000,
+          "replicates": [
+            3.9147297990000425,
+            3.8378103350000856,
+            4.224450106000177
+          ],
+          "median": 3.9147297990000425
+        }
+      ],
+      "affine_ols_slope_seconds_per_user": 0.003869957139590094,
+      "affine_ols_intercept_seconds": 0.05913458488529459,
+      "affine_ols_projected_seconds": 115.94500112991066,
+      "adjacent_median_estimates": [
+        {
+          "from_users": 100,
+          "to_users": 500,
+          "slope": 0.003995623987499357,
+          "intercept": 0.028615493250185864,
+          "projected_seconds": 119.67757579891843
+        },
+        {
+          "from_users": 500,
+          "to_users": 1000,
+          "slope": 0.003776604624000356,
+          "intercept": 0.13812517499968635,
+          "projected_seconds": 113.22855064069034
+        }
+      ],
+      "largest_sample_users": 1000,
+      "largest_sample_throughput_projected_seconds": [
+        117.22658383105627,
+        114.92323048157756,
+        126.50115842417529
+      ],
+      "warning": "Same configuration only. Extrapolation, not full-population measurement, guarantee, confidence interval or monetary estimate. No zero clipping."
+    }
+  ],
+  "factor_init_seconds": 6.028572320999956,
+  "fit_seconds": 25.970455018999928,
+  "spark_saved_affine_projection": {
+    "measured_points": [
+      {
+        "users": 100,
+        "seconds": [
+          15.31357828399996
+        ]
+      },
+      {
+        "users": 500,
+        "seconds": [
+          57.26893648000009
+        ]
+      },
+      {
+        "users": 1000,
+        "seconds": [
+          113.48234096400006
+        ]
+      }
+    ],
+    "seconds_per_user_slope_range": [
+      0.10488839549000034,
+      0.11242680896799993
+    ],
+    "projected_29945_seconds_range": [
+      3145.70774168306,
+      3367.676326542758
+    ],
+    "warning": "Adjacent measured 100/500/1000 point affine extrapolation across replicate/config ranges; unstable parallelism/fixed overhead and unrepresentative lowest IDs; not measured full workload, not a guarantee or DBU/dollar estimate."
+  },
+  "supersedes": "result.json projection.numpy mixed configurations and clipped a negative slope to zero; raw receipt intentionally preserved",
+  "planning_scoring_seconds": [
+    120,
+    180
+  ],
+  "planning_note": "Conservative provisional planning allowance, not a measured bound; excludes initialization, fit, evaluation, scheduler, export and distributed output writing."
+}
