@@ -1,0 +1,59 @@
+# Job: prepare the split once -> for_each trial id (bounded concurrency) -> train + evaluate + MLflow log per trial.
+# Serverless: no cluster is set, so tasks run on serverless compute (the only compute on Free Edition).
+# Job parameters are pushed to every task and land in the notebook widgets of the same name;
+# the for_each task adds trial_id = the current list element.
+resources:
+  jobs:
+    train_eval_mlflow:
+      name: als_train_eval_mlflow
+      max_concurrent_runs: 1
+      timeout_seconds: 14400
+      queue:
+        enabled: true
+      parameters:
+        - {name: catalog, default: "${var.catalog}"}
+        - {name: gold_schema, default: "${var.gold_schema}"}
+        - {name: input_table, default: "${var.input_table}"}
+        - {name: work_schema, default: "${var.work_schema}"}
+        - {name: split_id, default: "${var.split_id}"}
+        - {name: split_mode, default: "${var.split_mode}"}
+        - {name: split_seed, default: "${var.split_seed}"}
+        - {name: train_fraction, default: "${var.train_fraction}"}
+        - {name: recency_reference_utc, default: "${var.recency_reference_utc}"}
+        - {name: exclude_training_pairs, default: "${var.exclude_training_pairs}"}
+        - {name: trials_file, default: "${var.trials_file}"}
+        - {name: trial_ids, default: "${var.trial_ids}"}
+        - {name: round, default: "${var.round}"}
+        - {name: mlflow_experiment, default: "${var.mlflow_experiment}"}
+        - {name: register_model_name, default: "${var.register_model_name}"}
+        - {name: teammate, default: "${var.teammate}"}
+        - {name: mode, default: "${var.mode}"}
+      environments:
+        - environment_key: als_env
+          spec:
+            environment_version: "4"
+            dependencies:
+              # Declared because we could not confirm MLflow is preinstalled in serverless job environments.
+              # 02 also installs it on the fly if it is missing.
+              - "mlflow-skinny[databricks]>=2.16"
+      tasks:
+        - task_key: prepare
+          notebook_task:
+            notebook_path: ../01_prepare_random_split.py
+          environment_key: als_env
+          max_retries: 0
+        - task_key: trials
+          depends_on: [{task_key: prepare}]
+          for_each_task:
+            inputs: "{{job.parameters.trial_ids}}"
+            concurrency: ${var.concurrency}
+            task:
+              task_key: train_evaluate
+              notebook_task:
+                notebook_path: ../02_train_evaluate_trial.py
+                base_parameters:
+                  trial_id: "{{input}}"
+                  job_run_id: "{{job.run_id}}"
+                  task_run_id: "{{task.run_id}}"
+              environment_key: als_env
+              max_retries: 0

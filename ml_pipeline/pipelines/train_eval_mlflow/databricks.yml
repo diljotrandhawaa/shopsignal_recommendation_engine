@@ -1,0 +1,68 @@
+# Databricks Asset Bundle for the train/evaluate + MLflow pipeline (serverless).
+# NOT deployed by us. A teammate deploys it in THEIR workspace (Databricks CLI >= 0.218), from this folder:
+#   databricks bundle validate -t dev
+#   databricks bundle deploy   -t dev --var="catalog=<their_catalog>" --var="teammate=<their_name>"
+#   databricks bundle run train_eval_mlflow -t dev
+# Out of the box it prepares the random-event seed-226 split and runs exactly ONE trial: trial18_reference.
+bundle:
+  name: train_eval_mlflow
+
+include:
+  - resources/*.yml
+
+# Defaults mirror pipeline_config.DEFAULTS (tests/test_static.py checks this). Override with --var="name=value".
+variables:
+  catalog:
+    description: Unity Catalog catalog holding <gold_schema>.<input_table> (output of pipelines/raw_to_gold)
+    default: customer_behavior_data
+  gold_schema:
+    default: gold
+  input_table:
+    default: events_jan_mar_recurring_buyers
+  work_schema:
+    description: Schema (created if absent) for split tables and the results table
+    default: ml
+  split_id:
+    description: Empty = derived from the split parameters (random_event_seed226_tf80)
+    default: ""
+  split_mode:
+    description: random_event (reference) or random_customer_product_pair
+    default: random_event
+  split_seed:
+    default: "226"
+  train_fraction:
+    default: "0.8"
+  recency_reference_utc:
+    default: "2020-04-01T00:00:00Z"
+  exclude_training_pairs:
+    description: false = products already seen in training stay eligible and count as hits (reference)
+    default: "false"
+  trials_file:
+    description: Empty = trials/<trial_id>.json per trial; or a combined file such as trials/trials_example.json
+    default: ""
+  trial_ids:
+    description: JSON list of trial ids, one for_each iteration (= one MLflow run) per id
+    default: '["trial18_reference"]'
+  round:
+    default: r1
+  mlflow_experiment:
+    description: Workspace path of the MLflow experiment; {current_user} is replaced at run time
+    default: "/Users/{current_user}/data226_als_random_split"
+  register_model_name:
+    description: Empty = do not register; else a Unity Catalog model name catalog.schema.model
+    default: ""
+  teammate:
+    description: Your name; stored as a tag on every MLflow run and in the results table
+    default: unknown
+  mode:
+    description: create_only (refuse to rebuild an existing split with other parameters) or overwrite
+    default: create_only
+  concurrency:
+    description: Trials trained in parallel (for_each concurrency); keep 1..5
+    default: 4
+
+targets:
+  dev:
+    mode: development
+    default: true
+    # workspace.host comes from the teammate's CLI profile (databricks auth login / ~/.databrickscfg).

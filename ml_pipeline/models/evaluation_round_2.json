@@ -1,0 +1,621 @@
+{
+  "round": 2,
+  "title": "Directed cart influence and longer purchase memory evaluation",
+  "status": "saved_not_final_not_executed",
+  "purpose": "Follow round1 structured random search; refine around trial18 as one reference, not a proven optimum.",
+  "round_1": {
+    "description": "Structured randomized initial18 to narrow promising baseline candidates",
+    "candidate_file": "structured_random_search_initial_18.json",
+    "results_directory": "runs/als_structured_search_18",
+    "reference_trial": "initial_18"
+  },
+  "hypothesis": "Test stronger and longer-lasting cart contributions and longer purchase memory; no improvement presumed.",
+  "candidate_count": 30,
+  "varying": {
+    "cart_weight": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "purchase_half_life_days": [
+      10,
+      12
+    ],
+    "cart_half_life_days": [
+      2,
+      3,
+      4
+    ]
+  },
+  "fixed": {
+    "view_weight": 1,
+    "purchase_weight": 10,
+    "view_half_life_days": 1,
+    "compression": "sqrt_after_sum",
+    "alpha": 5,
+    "rank": 20,
+    "regParam": 0.1,
+    "maxIter": 10,
+    "implicitPrefs": true,
+    "nonnegative": false,
+    "seed": -7777456287253977377
+  },
+  "operation_order": "Split events first; weight and decay each training event, sum per customer-product, then sqrt.",
+  "evaluation": {
+    "k": [
+      5,
+      10,
+      20
+    ],
+    "outcomes": [
+      "view",
+      "cart",
+      "purchase",
+      "any_interaction"
+    ],
+    "metrics": [
+      "precision",
+      "recall",
+      "hit_rate",
+      "ndcg",
+      "map",
+      "mrr"
+    ],
+    "retain_subgroup_breakdowns": true,
+    "selection_metric": null,
+    "role": "development_not_final_test"
+  },
+  "data_protocol": {
+    "status": "carry_forward_round1_for_comparability_unless_explicitly_changed",
+    "source_table": "customer_behavior_data.gold.events_jan_mar_recurring_buyers",
+    "source_delta_version": 1,
+    "train_end_exclusive_utc": "2020-03-08T09:02:43Z",
+    "holdout_end_exclusive_utc": "2020-04-01T00:00:00Z",
+    "note": "Not the separate top10 cohort. No new split/cohort choice or execution authorized by saving."
+  },
+  "final_winner": null,
+  "candidates": [
+    {
+      "candidate_id": "round2_01",
+      "event_weights": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 2,
+        "purchase": 10
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_02",
+      "event_weights": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 10
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_03",
+      "event_weights": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 4,
+        "purchase": 10
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_04",
+      "event_weights": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 2,
+        "purchase": 12
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_05",
+      "event_weights": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 12
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_06",
+      "event_weights": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 4,
+        "purchase": 12
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_07",
+      "event_weights": {
+        "view": 1,
+        "cart": 4,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 2,
+        "purchase": 10
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_08",
+      "event_weights": {
+        "view": 1,
+        "cart": 4,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 10
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_09",
+      "event_weights": {
+        "view": 1,
+        "cart": 4,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 4,
+        "purchase": 10
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_10",
+      "event_weights": {
+        "view": 1,
+        "cart": 4,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 2,
+        "purchase": 12
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_11",
+      "event_weights": {
+        "view": 1,
+        "cart": 4,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 12
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_12",
+      "event_weights": {
+        "view": 1,
+        "cart": 4,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 4,
+        "purchase": 12
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_13",
+      "event_weights": {
+        "view": 1,
+        "cart": 5,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 2,
+        "purchase": 10
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_14",
+      "event_weights": {
+        "view": 1,
+        "cart": 5,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 10
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_15",
+      "event_weights": {
+        "view": 1,
+        "cart": 5,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 4,
+        "purchase": 10
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_16",
+      "event_weights": {
+        "view": 1,
+        "cart": 5,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 2,
+        "purchase": 12
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_17",
+      "event_weights": {
+        "view": 1,
+        "cart": 5,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 12
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_18",
+      "event_weights": {
+        "view": 1,
+        "cart": 5,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 4,
+        "purchase": 12
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_19",
+      "event_weights": {
+        "view": 1,
+        "cart": 6,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 2,
+        "purchase": 10
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_20",
+      "event_weights": {
+        "view": 1,
+        "cart": 6,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 10
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_21",
+      "event_weights": {
+        "view": 1,
+        "cart": 6,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 4,
+        "purchase": 10
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_22",
+      "event_weights": {
+        "view": 1,
+        "cart": 6,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 2,
+        "purchase": 12
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_23",
+      "event_weights": {
+        "view": 1,
+        "cart": 6,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 12
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_24",
+      "event_weights": {
+        "view": 1,
+        "cart": 6,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 4,
+        "purchase": 12
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_25",
+      "event_weights": {
+        "view": 1,
+        "cart": 7,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 2,
+        "purchase": 10
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_26",
+      "event_weights": {
+        "view": 1,
+        "cart": 7,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 10
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_27",
+      "event_weights": {
+        "view": 1,
+        "cart": 7,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 4,
+        "purchase": 10
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_28",
+      "event_weights": {
+        "view": 1,
+        "cart": 7,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 2,
+        "purchase": 12
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_29",
+      "event_weights": {
+        "view": 1,
+        "cart": 7,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 3,
+        "purchase": 12
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    },
+    {
+      "candidate_id": "round2_30",
+      "event_weights": {
+        "view": 1,
+        "cart": 7,
+        "purchase": 10
+      },
+      "half_life_days": {
+        "view": 1,
+        "cart": 4,
+        "purchase": 12
+      },
+      "compression": "sqrt_after_sum",
+      "alpha": 5,
+      "rank": 20,
+      "status": "planned_not_executed",
+      "metrics": null
+    }
+  ]
+}

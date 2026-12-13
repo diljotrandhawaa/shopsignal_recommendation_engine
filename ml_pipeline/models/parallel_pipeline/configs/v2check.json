@@ -1,0 +1,33 @@
+[
+ {
+  "trial_id": "initial_18",
+  "candidate_id": "candidate_154",
+  "event_weights": {
+   "view": 1,
+   "cart": 3,
+   "purchase": 10
+  },
+  "half_life_days": {
+   "view": 1,
+   "cart": 1,
+   "purchase": 7.0
+  },
+  "purchase_half_life_exact": {
+   "numerator": 7,
+   "denominator": 1,
+   "basis": "existing"
+  },
+  "compression": "sqrt",
+  "alpha": 5,
+  "rank": 20,
+  "regParam": 0.1,
+  "maxIter": 10,
+  "nonnegative": false,
+  "implicitPrefs": true,
+  "seed": -7777456287253977377,
+  "numUserBlocks": 10,
+  "numItemBlocks": 10,
+  "checkpointInterval": 10,
+  "coldStartStrategy": "nan"
+ }
+]
