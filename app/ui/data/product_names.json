@@ -1,0 +1,354 @@
+{
+ "_note": "DEMO DISPLAY NAMES. REES46 has no product names. Brand and price come from the data (product_lookup.csv); these names were chosen to fit that brand, category and price and are illustrative. 'category' here is used only when the data has none.",
+ "names": {
+  "1002524": {
+   "name": "Apple iPhone XR, 128 GB, (PRODUCT)RED"
+  },
+  "1002544": {
+   "name": "Apple iPhone XR, 64 GB, Blue"
+  },
+  "1002547": {
+   "name": "Apple iPhone XR, 64 GB, Black"
+  },
+  "1003306": {
+   "name": "Apple iPhone XR, 256 GB, White"
+  },
+  "1003316": {
+   "name": "Apple iPhone XS Max, 64 GB, Gold"
+  },
+  "1004226": {
+   "name": "Apple iPhone 11, 128 GB, Black"
+  },
+  "1004227": {
+   "name": "Apple iPhone 11, 128 GB, White"
+  },
+  "1004246": {
+   "name": "Apple iPhone 11, 128 GB, Purple"
+  },
+  "1004249": {
+   "name": "Apple iPhone XS, 64 GB, Space Gray"
+  },
+  "1004258": {
+   "name": "Apple iPhone 11, 128 GB, (PRODUCT)RED"
+  },
+  "1004565": {
+   "name": "Huawei P Smart 2019, 64 GB, Aurora Blue"
+  },
+  "1004720": {
+   "name": "Huawei Y6 2019, 32 GB, Amber Brown"
+  },
+  "1004723": {
+   "name": "Huawei Y6 2019, 32 GB, Midnight Black"
+  },
+  "1004767": {
+   "name": "Samsung Galaxy A50, 64 GB, Black"
+  },
+  "1004785": {
+   "name": "Huawei P30 Lite, 128 GB, Peacock Blue"
+  },
+  "1004856": {
+   "name": "Samsung Galaxy A30s, 32 GB, Prism Crush Violet"
+  },
+  "1004903": {
+   "name": "Huawei Y5 2019, 32 GB, Sapphire Blue"
+  },
+  "1005003": {
+   "name": "Huawei P Smart Z, 64 GB, Emerald Green"
+  },
+  "1005017": {
+   "name": "Huawei Y5 Lite, 16 GB, Modern Black"
+  },
+  "1005098": {
+   "name": "Samsung Galaxy A10s, 32 GB, Blue"
+  },
+  "1005100": {
+   "name": "Samsung Galaxy A10s, 32 GB, Black"
+  },
+  "1005105": {
+   "name": "Apple iPhone 11 Pro Max, 256 GB, Space Gray"
+  },
+  "1005106": {
+   "name": "Apple iPhone 11 Pro Max, 256 GB, Gold"
+  },
+  "1005115": {
+   "name": "Apple iPhone 11 Pro, 64 GB, Midnight Green"
+  },
+  "1005116": {
+   "name": "Apple iPhone 11 Pro, 64 GB, Space Gray"
+  },
+  "1005118": {
+   "name": "Apple iPhone 11 Pro, 64 GB, Silver"
+  },
+  "1005124": {
+   "name": "Apple iPhone 11 Pro Max, 256 GB, Midnight Green"
+  },
+  "1005129": {
+   "name": "Apple iPhone 11 Pro, 256 GB, Midnight Green"
+  },
+  "1005132": {
+   "name": "Apple iPhone 11 Pro, 256 GB, Gold"
+  },
+  "1005135": {
+   "name": "Apple iPhone 11 Pro Max, 512 GB, Space Gray"
+  },
+  "1005169": {
+   "name": "Samsung Galaxy A30s, 64 GB, Prism Crush White"
+  },
+  "1005212": {
+   "name": "Samsung Galaxy A20s, 32 GB, Blue"
+  },
+  "1307545": {
+   "name": "Lenovo IdeaPad S145 15.6\" Laptop, AMD A6, 4 GB RAM, 500 GB HDD"
+  },
+  "1801690": {
+   "name": "Samsung 43\" 4K UHD Smart TV, RU7100 Series"
+  },
+  "2900958": {
+   "name": "ARG Solo Microwave Oven, 20 L, 700 W, White"
+  },
+  "3700926": {
+   "name": "Samsung Bagless Cyclone Vacuum Cleaner, 1,800 W, Blue"
+  },
+  "3701134": {
+   "name": "Bosch Series 4 Bagless Vacuum Cleaner, 700 W, Red"
+  },
+  "4100126": {
+   "name": "Sony PlayStation 4 Slim, 500 GB, Jet Black",
+   "category": "electronics.video.console",
+   "emoji": "🎮"
+  },
+  "4100129": {
+   "name": "Sony PlayStation 4 Pro, 1 TB, Jet Black",
+   "category": "electronics.video.console",
+   "emoji": "🎮"
+  },
+  "4100151": {
+   "name": "Sony PlayStation 4 Slim, 1 TB + FIFA 20 Bundle",
+   "category": "electronics.video.console",
+   "emoji": "🎮"
+  },
+  "4100346": {
+   "name": "Sony PlayStation 4 Slim, 1 TB, Glacier White",
+   "category": "electronics.video.console",
+   "emoji": "🎮"
+  },
+  "4803977": {
+   "name": "Samsung Galaxy Buds True Wireless Earbuds, White"
+  },
+  "4804055": {
+   "name": "Apple AirPods with Wireless Charging Case"
+  },
+  "4804056": {
+   "name": "Apple AirPods with Charging Case (2nd generation)"
+  },
+  "4804295": {
+   "name": "Xiaomi Redmi AirDots True Wireless Earbuds, Black"
+  },
+  "4804660": {
+   "name": "Xiaomi Redmi AirDots S True Wireless Earbuds"
+  },
+  "4804718": {
+   "name": "Apple AirPods Pro with Wireless Charging Case"
+  },
+  "5100337": {
+   "name": "Apple Watch Series 3 (GPS), 42 mm, Space Gray Aluminium"
+  },
+  "5100562": {
+   "name": "Apple Watch Series 3 (GPS), 38 mm, Silver Aluminium"
+  },
+  "5100816": {
+   "name": "Xiaomi Mi Smart Band 4 Fitness Tracker",
+   "category": "electronics.clocks",
+   "emoji": "⌚"
+  },
+  "5100855": {
+   "name": "Apple Watch Series 5 (GPS), 44 mm, Space Gray Aluminium"
+  },
+  "5801656": {
+   "name": "Element 2.1 Soundbar with Wireless Subwoofer, 120 W"
+  },
+  "22700129": {
+   "name": "FORCE 94-Piece Socket Wrench Set, 1/4\" & 1/2\" Drive",
+   "category": "construction.tools.wrench",
+   "emoji": "🔧"
+  },
+  "26300078": {
+   "name": "Lucente 14K White Gold Diamond Stud Earrings",
+   "category": "accessories.jewelry",
+   "emoji": "💎"
+  },
+  "26300080": {
+   "name": "Lucente 14K Yellow Gold Sapphire Pendant Necklace",
+   "category": "accessories.jewelry",
+   "emoji": "💎"
+  },
+  "26300084": {
+   "name": "Lucente 14K White Gold Diamond Solitaire Ring",
+   "category": "accessories.jewelry",
+   "emoji": "💍"
+  },
+  "26300089": {
+   "name": "Lucente 14K Rose Gold Topaz Drop Earrings",
+   "category": "accessories.jewelry",
+   "emoji": "💎"
+  },
+  "26300090": {
+   "name": "Lucente 14K Yellow Gold Diamond Hoop Earrings",
+   "category": "accessories.jewelry",
+   "emoji": "💎"
+  },
+  "26300188": {
+   "name": "Lucente 18K White Gold Diamond Halo Ring",
+   "category": "accessories.jewelry",
+   "emoji": "💍"
+  },
+  "26300190": {
+   "name": "Lucente 14K Gold Emerald Tennis Bracelet",
+   "category": "accessories.jewelry",
+   "emoji": "💎"
+  },
+  "26400299": {
+   "name": "Lucente 925 Sterling Silver Heart Pendant",
+   "category": "accessories.jewelry",
+   "emoji": "💎"
+  },
+  "100022253": {
+   "name": "ASUS VivoBook 15 15.6\" Laptop, Celeron N4000, 4 GB RAM, 500 GB HDD"
+  },
+  "100023514": {
+   "name": "Acer Nitro 5 15.6\" Gaming Laptop, Core i5, GTX 1650, 8 GB RAM",
+   "category": "computers.notebook",
+   "emoji": "💻"
+  },
+  "100058915": {
+   "name": "IQOS 3 DUO Leather Carry Case, Slate Grey",
+   "category": "accessories.case",
+   "emoji": "👜"
+  },
+  "100068488": {
+   "name": "Samsung Galaxy A51, 128 GB, Prism Crush Black",
+   "category": "electronics.smartphone",
+   "emoji": "📱"
+  },
+  "100086203": {
+   "name": "Samsung Galaxy A01, 16 GB, Black",
+   "category": "electronics.smartphone",
+   "emoji": "📱"
+  },
+  "100148861": {
+   "name": "Lucente 14K Rose Gold Diamond Hoop Earrings",
+   "category": "accessories.jewelry",
+   "emoji": "💎"
+  },
+  "1002525": {
+   "name": "Apple iPhone XR, 128 GB, White"
+  },
+  "1002540": {
+   "name": "Apple iPhone XR, 64 GB, White"
+  },
+  "1003312": {
+   "name": "Apple iPhone 11, 128 GB, Green"
+  },
+  "1003319": {
+   "name": "Apple iPhone XS Max, 256 GB, Space Gray"
+  },
+  "1004209": {
+   "name": "Samsung Galaxy A2 Core, 16 GB, Black"
+  },
+  "1004210": {
+   "name": "Samsung Galaxy A2 Core, 16 GB, Blue"
+  },
+  "1004225": {
+   "name": "Apple iPhone 11, 256 GB, White"
+  },
+  "1004708": {
+   "name": "Huawei P Smart 2019, 64 GB, Midnight Black"
+  },
+  "1004873": {
+   "name": "Samsung Galaxy A51, 64 GB, Prism Crush Black"
+  },
+  "1004905": {
+   "name": "Huawei Y5 2019, 32 GB, Amber Brown"
+  },
+  "1005104": {
+   "name": "Apple iPhone 11 Pro, 64 GB, Gold"
+  },
+  "1005144": {
+   "name": "Apple iPhone 11 Pro Max, 512 GB, Midnight Green"
+  },
+  "1005160": {
+   "name": "Xiaomi Redmi Note 8 Pro, 64 GB, Mineral Grey"
+  },
+  "1005203": {
+   "name": "Xiaomi Redmi 8, 32 GB, Onyx Black"
+  },
+  "1307589": {
+   "name": "Acer Aspire 3 15.6\" Laptop, 4 GB RAM, 500 GB HDD"
+  },
+  "1801881": {
+   "name": "Samsung 50\" 4K UHD Smart TV"
+  },
+  "2500566": {
+   "name": "Asel 36 L Electric Countertop Oven"
+  },
+  "3300349": {
+   "name": "Redmond 5 L Multicooker",
+   "category": "appliances.kitchen.multicooker",
+   "emoji": "🍲"
+  },
+  "3600661": {
+   "name": "Samsung 6 kg Front-Load Washing Machine"
+  },
+  "3601405": {
+   "name": "Beko 5 kg Front-Load Washing Machine"
+  },
+  "4100374": {
+   "name": "Sony PlayStation 4 Pro, 1 TB + Two Controllers",
+   "category": "electronics.video.console",
+   "emoji": "🎮"
+  },
+  "4803879": {
+   "name": "Xiaomi Mi True Wireless Earphones 2"
+  },
+  "4803976": {
+   "name": "Samsung Galaxy Buds True Wireless Earbuds, Black"
+  },
+  "5100604": {
+   "name": "Apple Watch Series 3 (GPS + Cellular), 38 mm, Gold Aluminium"
+  },
+  "5100689": {
+   "name": "Apple Watch Series 5 (GPS), 40 mm, Gold Aluminium"
+  },
+  "5100852": {
+   "name": "Apple Watch Series 5 (GPS + Cellular), 44 mm, Silver Stainless Steel"
+  },
+  "5300763": {
+   "name": "Vitek 1.7 L Electric Kettle",
+   "category": "appliances.kitchen.kettle",
+   "emoji": "🫖"
+  },
+  "5801655": {
+   "name": "Element 10\" Active Car Subwoofer"
+  },
+  "22700084": {
+   "name": "FORCE 216-Piece Mechanic's Tool Set",
+   "category": "construction.tools.set",
+   "emoji": "🔧"
+  },
+  "26300076": {
+   "name": "Lucente 14K White Gold Diamond Pendant",
+   "category": "accessories.jewelry",
+   "emoji": "💎"
+  },
+  "26300108": {
+   "name": "Lucente 18K White Gold Diamond Tennis Bracelet",
+   "category": "accessories.jewelry",
+   "emoji": "💎"
+  },
+  "100170834": {
+   "name": "HP 24\" Full HD IPS Monitor",
+   "category": "computers.peripherals.monitor",
+   "emoji": "🖥️"
+  }
+ }
+}

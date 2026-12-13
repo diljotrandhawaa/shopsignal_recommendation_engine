@@ -1,0 +1,16 @@
+# Default-deny: only what the Dockerfile COPYs is sent to the build context.
+*
+!Dockerfile
+!requirements.lock.txt
+!app.py
+!docker_serve.py
+!model_metadata.json
+!model/
+!model/**
+# Never send secrets/caches even if re-included above.
+**/__pycache__
+**/*.pyc
+**/.env
+**/api_key
+**/.databrickscfg
+**/*.pem

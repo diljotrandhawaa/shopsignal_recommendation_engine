@@ -1,0 +1,12 @@
+.venv/
+model/
+download_cache/
+runtime/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.db
+.env
+api_key
+.server.json
+evidence/*.xml

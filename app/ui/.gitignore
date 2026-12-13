@@ -1,0 +1,5 @@
+# local settings and runtime output
+.streamlit/secrets.toml
+session_logs/
+__pycache__/
+*.pyc
