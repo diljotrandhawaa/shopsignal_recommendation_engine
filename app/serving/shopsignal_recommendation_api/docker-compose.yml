@@ -1,0 +1,41 @@
+# ShopSignal recommendation API.  Usage (from this folder):
+#   copy .env.example .env      # then put a long random secret in .env (never commit .env)
+#   docker compose up -d --build
+#   curl http://127.0.0.1:8767/health
+# The host port defaults to 8767 so it does not clash with the Windows-venv service on 8766.
+services:
+  api:
+    build: .
+    image: shopsignal-recommendation-api:1.0.0
+    container_name: shopsignal-recommendation-api
+    environment:
+      # Required. Read from the shell environment or the git-ignored .env file; compose refuses to start without it.
+      API_KEY: ${API_KEY:?Set API_KEY in .env (copy .env.example) or in the shell}
+      # Swap in another compatible MLflow pyfunc without rebuilding: mount it and point these at it.
+      SHOPSIGNAL_MODEL_PATH: ${SHOPSIGNAL_MODEL_PATH:-/app/model}
+      SHOPSIGNAL_METADATA_PATH: ${SHOPSIGNAL_METADATA_PATH:-/app/model_metadata.json}
+    # volumes:
+    #   - ./other_model:/models/other:ro             # then SHOPSIGNAL_MODEL_PATH=/models/other in .env
+    #   - ./other_metadata.json:/models/other_metadata.json:ro
+    ports:
+      - "127.0.0.1:${SHOPSIGNAL_HOST_PORT:-8767}:8000"   # loopback only; no LAN exposure
+    restart: "no"
+    read_only: true
+    tmpfs:
+      - /app/runtime:uid=10001,gid=10001
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+
+  # ui:
+  #   Placeholder for the teammate's UI service (not built or tested here).
+  #   It should call http://api:8000 server-side with the X-API-Key header and never expose the key to the browser.
+  #   build: ../path/to/ui
+  #   environment:
+  #     API_BASE_URL: http://api:8000
+  #     API_KEY: ${API_KEY}
+  #   depends_on:
+  #     api:
+  #       condition: service_healthy
+  #   ports:
+  #     - "127.0.0.1:8768:<ui-port>"

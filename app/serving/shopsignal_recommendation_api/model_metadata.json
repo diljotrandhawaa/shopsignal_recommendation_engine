@@ -1,0 +1,232 @@
+{
+  "model_id": "m-2438387700cc46afb50fd76707e4c01e",
+  "trial_id": "trial18_reference",
+  "config": {
+    "alpha": 5.0,
+    "checkpointInterval": 10,
+    "coldStartStrategy": "nan",
+    "compression": "sqrt",
+    "event_weights": {
+      "cart": 3.0,
+      "purchase": 10.0,
+      "view": 1.0
+    },
+    "half_life_days": {
+      "cart": 1.0,
+      "purchase": 7.0,
+      "view": 1.0
+    },
+    "implicitPrefs": true,
+    "label": "Round 1 Trial 18 recipe (our reference): weights 1/3/10, half-lives 1/1/7 days, sqrt after sum, alpha 5, rank 20",
+    "maxIter": 10,
+    "nonnegative": false,
+    "numItemBlocks": 10,
+    "numUserBlocks": 10,
+    "rank": 20,
+    "regParam": 0.1,
+    "seed": -7777456287253977377,
+    "trial_id": "trial18_reference"
+  },
+  "evaluation": {
+    "split_protocol": "random_event",
+    "interpretation": "Offline random-event holdout ranking metrics, not measured sales uplift or a prospective temporal test.",
+    "metrics": {
+      "metrics": {
+        "view": {
+          "evaluated_users": 39612,
+          "target_pairs": 906901,
+          "targets_in_trained_catalog": 898207,
+          "at_k": {
+            "5": {
+              "precision": 0.2770574573361608,
+              "recall": 0.15415282354179052,
+              "hit_rate": 0.7266232454811673,
+              "ndcg": 0.3268795537176948,
+              "map": 0.22975371520414692,
+              "mrr": 0.5309678885186307
+            },
+            "10": {
+              "precision": 0.20707361405634658,
+              "recall": 0.21072362081537235,
+              "hit_rate": 0.804074522871857,
+              "ndcg": 0.30052264093722453,
+              "map": 0.18438900978077044,
+              "mrr": 0.5415670996763847
+            },
+            "20": {
+              "precision": 0.14479450671513683,
+              "recall": 0.2700289523675559,
+              "hit_rate": 0.8579218418661012,
+              "ndcg": 0.29243200785087275,
+              "map": 0.16476544778407584,
+              "mrr": 0.5453574135792584
+            }
+          }
+        },
+        "cart": {
+          "evaluated_users": 35867,
+          "target_pairs": 130734,
+          "targets_in_trained_catalog": 130492,
+          "at_k": {
+            "5": {
+              "precision": 0.14902835475506732,
+              "recall": 0.25550382534536986,
+              "hit_rate": 0.5082108902333622,
+              "ndcg": 0.24843846496213445,
+              "map": 0.18517203991288805,
+              "mrr": 0.344140853709538
+            },
+            "10": {
+              "precision": 0.10340424345498649,
+              "recall": 0.3360790833381799,
+              "hit_rate": 0.5938327710709008,
+              "ndcg": 0.273594003945702,
+              "map": 0.19292985986454547,
+              "mrr": 0.35573494404592626
+            },
+            "20": {
+              "precision": 0.06588368137842586,
+              "recall": 0.4100313697813164,
+              "hit_rate": 0.6598265815373463,
+              "ndcg": 0.2980937507882216,
+              "map": 0.20151885587314372,
+              "mrr": 0.3603752885577956
+            }
+          }
+        },
+        "purchase": {
+          "evaluated_users": 31974,
+          "target_pairs": 89498,
+          "targets_in_trained_catalog": 89490,
+          "at_k": {
+            "5": {
+              "precision": 0.12213048101582535,
+              "recall": 0.2531712577458018,
+              "hit_rate": 0.43985738412460124,
+              "ndcg": 0.22608443195199435,
+              "map": 0.17255367208078787,
+              "mrr": 0.28949563186755906
+            },
+            "10": {
+              "precision": 0.0846906861825233,
+              "recall": 0.336865609371184,
+              "hit_rate": 0.5289610308375555,
+              "ndcg": 0.25445654505322657,
+              "map": 0.18343789311454445,
+              "mrr": 0.3015130473072864
+            },
+            "20": {
+              "precision": 0.054092387564896476,
+              "recall": 0.41457002665140685,
+              "hit_rate": 0.6003002439482079,
+              "ndcg": 0.27920195903537465,
+              "map": 0.19199735595038936,
+              "mrr": 0.3065108635573553
+            }
+          }
+        },
+        "any_interaction": {
+          "evaluated_users": 39849,
+          "target_pairs": 977351,
+          "targets_in_trained_catalog": 968421,
+          "at_k": {
+            "5": {
+              "precision": 0.326602926045823,
+              "recall": 0.1577944504337656,
+              "hit_rate": 0.7830560365379307,
+              "ndcg": 0.3747532026749285,
+              "map": 0.27018785498590514,
+              "mrr": 0.5971642952144345
+            },
+            "10": {
+              "precision": 0.2444452809355316,
+              "recall": 0.2171592475499486,
+              "hit_rate": 0.8475494993600843,
+              "ndcg": 0.33773565813323164,
+              "map": 0.21173963601531912,
+              "mrr": 0.6060257631288272
+            },
+            "20": {
+              "precision": 0.17037943235714822,
+              "recall": 0.2789729814979406,
+              "hit_rate": 0.892218123415895,
+              "ndcg": 0.3233793578869889,
+              "map": 0.18527442452410992,
+              "mrr": 0.6091800640108418
+            }
+          }
+        }
+      },
+      "coverage": {
+        "recommended_users": 39849,
+        "unique_recommended_products": 452,
+        "catalog_products": 186590,
+        "catalog_fraction": 0.0024224234953641676
+      },
+      "users": {
+        "with_holdout_events": 39849,
+        "evaluated": 39849,
+        "holdout_only_not_scorable": 0
+      },
+      "training_strengths": {
+        "pairs": 2469398,
+        "min": 2.0103069242242543e-14,
+        "max": 18.051453971946916,
+        "mean": 0.10712292524222815,
+        "nonpositive": 0
+      },
+      "effective_als_parameters": {
+        "rank": 20,
+        "alpha": 5.0,
+        "regParam": 0.1,
+        "maxIter": 10,
+        "implicitPrefs": true,
+        "nonnegative": false,
+        "numUserBlocks": 10,
+        "numItemBlocks": 10,
+        "checkpointInterval": 10,
+        "coldStartStrategy": "nan",
+        "seed": -7777456287253977377
+      },
+      "timings": {
+        "strength_seconds": 1.92281191699999,
+        "fit_seconds": 28.958404166999998,
+        "load_seconds": 11.239448915999986,
+        "recommendation_seconds": 84.02789888000001,
+        "evaluation_seconds": 3.0147069330000136
+      }
+    },
+    "split": {
+      "assignment": "pmod(xxhash64(INT seed, user_id, product_id, event_type, event_time), 1000000) < 800000 -> train",
+      "exclude_training_pairs": false,
+      "hash_buckets": 1000000,
+      "layout_version": "v1",
+      "recency_reference_utc": "2020-04-01T00:00:00Z",
+      "source_counts": {
+        "events": 7734928,
+        "pairs": 2814817,
+        "users": 39898
+      },
+      "source_table": "russia_ecomm.gold.events_jan_mar_recurring_buyers",
+      "source_version": 0,
+      "spark_version": "4.2.0",
+      "split_counts": {
+        "evaluated_users": 39849,
+        "holdout_events": 1548403,
+        "holdout_pairs": 977351,
+        "holdout_pairs_also_in_train": 631932,
+        "holdout_products": 128997,
+        "holdout_users": 39849,
+        "train_events": 6186525,
+        "train_pairs": 2469398,
+        "train_products": 186590,
+        "train_users": 39898
+      },
+      "split_id": "random_event_seed226_tf80",
+      "split_mode": "random_event",
+      "split_seed": 226,
+      "train_fingerprint": 3093220465821996,
+      "train_fraction": 0.8
+    }
+  }
+}

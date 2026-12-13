@@ -1,0 +1,21 @@
+{
+  "model_uri": "models:/m-2438387700cc46afb50fd76707e4c01e",
+  "run_id": "ffc3d7ce7735454bbb98327be474b2b4",
+  "method": "official_mlflow",
+  "hashes": {
+    "conda.yaml": "463f1586633ad2ffc995077de4ee9cb69c6e31735787362c1d9f10e3f374c0ff",
+    "input_example.json": "33e2e6ed38a0ed6c47aa7d2b7ffc0a40d42c979493f40bdcba21fa2a38e52553",
+    "MLmodel": "bbcc40b557164ba92b453eb81b6f06a06986d2bc4a37792d8d8b031c76944456",
+    "python_env.yaml": "5be9838b0204a0e63ce167ecd06e67c3c8c18d502193c704da62a28c20bff8b2",
+    "python_model.pkl": "0428b5a0bc1355fce478abadbc844fca87e0fa6e3621b378f77c73f4bb0b276f",
+    "registered_model_meta": "f6f1956a8fc1e03c255aeb1c2a61d3efbc436b068d20cb34ff21e8ff74f1fc15",
+    "requirements.txt": "603b9c14e78103965beac881320b030a0a8779fd102f92a2ae80b8c9086c94b1",
+    "serving_input_example.json": "dbda483202738442c5825bd1724d05d80462373aeea22766b4a3a63a4293091a",
+    "artifacts/als_arrays.npz": "12488cf85de8435d6129c58f2f0ad29bceb9a707112f7c571e799080d40e8170",
+    "code/als_trial_lib.py": "a71a0a556f6303ce984c0468d29266a675c5cbc791eb1d853da254aa87be3c17",
+    "metadata/conda.yaml": "463f1586633ad2ffc995077de4ee9cb69c6e31735787362c1d9f10e3f374c0ff",
+    "metadata/MLmodel": "bbcc40b557164ba92b453eb81b6f06a06986d2bc4a37792d8d8b031c76944456",
+    "metadata/python_env.yaml": "5be9838b0204a0e63ce167ecd06e67c3c8c18d502193c704da62a28c20bff8b2",
+    "metadata/requirements.txt": "603b9c14e78103965beac881320b030a0a8779fd102f92a2ae80b8c9086c94b1"
+  }
+}

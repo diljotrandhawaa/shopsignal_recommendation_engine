@@ -1,0 +1,59 @@
+{
+  "sha256": "12488cf85de8435d6129c58f2f0ad29bceb9a707112f7c571e799080d40e8170",
+  "bytes": 23341367,
+  "zip_crc_passed": true,
+  "headers": {
+    "user_ids.npy": {
+      "descr": "<i8",
+      "fortran_order": false,
+      "shape": [
+        39898
+      ]
+    },
+    "user_factors.npy": {
+      "descr": "<f4",
+      "fortran_order": false,
+      "shape": [
+        39898,
+        20
+      ]
+    },
+    "item_ids.npy": {
+      "descr": "<i8",
+      "fortran_order": false,
+      "shape": [
+        186590
+      ]
+    },
+    "item_factors.npy": {
+      "descr": "<f4",
+      "fortran_order": false,
+      "shape": [
+        186590,
+        20
+      ]
+    },
+    "hist_users.npy": {
+      "descr": "<i8",
+      "fortran_order": false,
+      "shape": [
+        39898
+      ]
+    },
+    "hist_indptr.npy": {
+      "descr": "<i8",
+      "fortran_order": false,
+      "shape": [
+        39899
+      ]
+    },
+    "hist_items.npy": {
+      "descr": "<i8",
+      "fortran_order": false,
+      "shape": [
+        2469398
+      ]
+    }
+  },
+  "training_helper_sha256": "a71a0a556f6303ce984c0468d29266a675c5cbc791eb1d853da254aa87be3c17"
+}

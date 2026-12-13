@@ -1,0 +1,27 @@
+{
+  "model_id": "m-2438387700cc46afb50fd76707e4c01e",
+  "run_id": "ffc3d7ce7735454bbb98327be474b2b4",
+  "split": "random_event_seed226_tf80 (80% train / 20% held out, per event)",
+  "source": "Trial 18 row of the five-model comparison on the random split (metric_comparison.csv), as reported in the project report",
+  "k": 10,
+  "outcomes": {
+    "any_interaction": {
+      "evaluated_users": 39849,
+      "hit_rate": 0.8475494993600843,
+      "precision": 0.2444452809355316,
+      "recall": 0.2171592475499486,
+      "ndcg": 0.33773565813323164,
+      "map": 0.21173963601531912,
+      "mrr": 0.6060257631288272
+    },
+    "purchase": {
+      "evaluated_users": 31974,
+      "hit_rate": 0.5289610308375555,
+      "precision": 0.0846906861825233,
+      "recall": 0.336865609371184,
+      "ndcg": 0.25445654505322657,
+      "map": 0.18343789311454445,
+      "mrr": 0.3015130473072864
+    }
+  }
+}
